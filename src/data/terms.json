@@ -1,0 +1,1537 @@
+{
+ "totalTerms": 1847,
+ "topics": [
+  {
+   "en": "Space Management",
+   "vi": "Quản lý không gian",
+   "count": 260
+  },
+  {
+   "en": "General Maintenance",
+   "vi": "Bảo trì chung",
+   "count": 143
+  },
+  {
+   "en": "Cleaning Services",
+   "vi": "Dịch vụ vệ sinh",
+   "count": 120
+  },
+  {
+   "en": "Electrical",
+   "vi": "Điện",
+   "count": 111
+  },
+  {
+   "en": "Health, Safety, Compliance",
+   "vi": "An toàn, sức khỏe, tuân thủ",
+   "count": 103
+  },
+  {
+   "en": "Financial Management",
+   "vi": "Quản lý tài chính",
+   "count": 92
+  },
+  {
+   "en": "Technology & Systems",
+   "vi": "Công nghệ và hệ thống",
+   "count": 83
+  },
+  {
+   "en": "Building Operations",
+   "vi": "Vận hành tòa nhà",
+   "count": 71
+  },
+  {
+   "en": "Life Safety Systems",
+   "vi": "Hệ thống an toàn sinh mạng",
+   "count": 68
+  },
+  {
+   "en": "General Facilities Management",
+   "vi": "Quản lý cơ sở vật chất chung",
+   "count": 62
+  },
+  {
+   "en": "Reception & Guest Services",
+   "vi": "Lễ tân và dịch vụ khách",
+   "count": 56
+  },
+  {
+   "en": "Transport Services",
+   "vi": "Dịch vụ vận chuyển",
+   "count": 48
+  },
+  {
+   "en": "Pest Control",
+   "vi": "Kiểm soát dịch hại",
+   "count": 46
+  },
+  {
+   "en": "Human Resources",
+   "vi": "Nhân sự",
+   "count": 43
+  },
+  {
+   "en": "Sustainability & Energy",
+   "vi": "Bền vững và năng lượng",
+   "count": 41
+  },
+  {
+   "en": "Strategy & Innovation",
+   "vi": "Chiến lược và đổi mới",
+   "count": 41
+  },
+  {
+   "en": "Mailroom & Courier Services",
+   "vi": "Thư tín và chuyển phát",
+   "count": 40
+  },
+  {
+   "en": "Events",
+   "vi": "Sự kiện",
+   "count": 40
+  },
+  {
+   "en": "Landscaping",
+   "vi": "Cảnh quan",
+   "count": 39
+  },
+  {
+   "en": "AV & Communication Systems",
+   "vi": "Nghe nhìn và liên lạc",
+   "count": 35
+  },
+  {
+   "en": "Building Automation Systems",
+   "vi": "Tự động hóa tòa nhà",
+   "count": 31
+  },
+  {
+   "en": "Advanced Concepts",
+   "vi": "Khái niệm nâng cao",
+   "count": 31
+  },
+  {
+   "en": "Indoor Plant",
+   "vi": "Cây xanh trong nhà",
+   "count": 30
+  },
+  {
+   "en": "Business Continuity & Risk",
+   "vi": "Kinh doanh liên tục và rủi ro",
+   "count": 30
+  },
+  {
+   "en": "Mechanical",
+   "vi": "Cơ khí",
+   "count": 26
+  },
+  {
+   "en": "Sourcing Process",
+   "vi": "Quy trình tìm nguồn cung",
+   "count": 26
+  },
+  {
+   "en": "Laws, Ethics & Compliance",
+   "vi": "Luật, đạo đức và tuân thủ",
+   "count": 26
+  },
+  {
+   "en": "Emergency",
+   "vi": "Khẩn cấp",
+   "count": 24
+  },
+  {
+   "en": "Vendor Management",
+   "vi": "Quản lý nhà cung cấp",
+   "count": 23
+  },
+  {
+   "en": "Procurement Basics",
+   "vi": "Mua sắm cơ bản",
+   "count": 21
+  },
+  {
+   "en": "Building Fabric",
+   "vi": "Kết cấu tòa nhà",
+   "count": 17
+  },
+  {
+   "en": "HVAC",
+   "vi": "Điều hòa thông gió",
+   "count": 14
+  },
+  {
+   "en": "Plumbing & Drainage",
+   "vi": "Cấp thoát nước",
+   "count": 6
+  }
+ ],
+ "terms": [
+  {
+   "word": "Audit trail",
+   "ipa": "/ˈɔdɪt treɪl/",
+   "meaning": "Dấu vết kiểm toán",
+   "note": "Ghi lại các thay đổi và kiểm tra nội bộ.",
+   "topic": 9
+  },
+  {
+   "word": "Cost Control",
+   "ipa": "/kɔst kənˈtroʊl/",
+   "meaning": "Kiểm soát chi phí",
+   "note": "Đảm bảo chi phí trong giới hạn.",
+   "topic": 9
+  },
+  {
+   "word": "BI dashboard",
+   "ipa": "/baɪ ˈdæʃˌbɔrd/",
+   "meaning": "Bảng điều khiển BI",
+   "note": "Công cụ tổng hợp và phân tích dữ liệu.",
+   "topic": 9
+  },
+  {
+   "word": "Project scope",
+   "ipa": "/ˈprɑʤɛkt skoʊp/",
+   "meaning": "Phạm vi dự án",
+   "note": "Phạm vi công việc, thời gian và nguồn lực.",
+   "topic": 9
+  },
+  {
+   "word": "Site readiness",
+   "ipa": "/saɪt ˈrɛdinəs/",
+   "meaning": "Sự sẵn sàng của công trình",
+   "note": "Mức độ hoàn thiện để triển khai dự án.",
+   "topic": 9
+  },
+  {
+   "word": "Occupancy Costs",
+   "ipa": "/ˈɑkjəpənsi kɔsts/",
+   "meaning": "Chi phí sử dụng mặt bằng",
+   "note": "Toàn bộ chi phí phát sinh từ việc sử dụng không gian bao gồm tiền thuê, điện nước, bảo trì và các dịch vụ liên quan.",
+   "topic": 9
+  },
+  {
+   "word": "Elevator / Lift",
+   "ipa": "/ˈɛləˌveɪtər lɪft/",
+   "meaning": "Thang máy",
+   "note": "Thiết bị di chuyển giữa các tầng của tòa nhà.",
+   "topic": 7
+  },
+  {
+   "word": "Grab Bar",
+   "ipa": "/græb bɑr/",
+   "meaning": "Tay vịn",
+   "note": "Thanh tay nắm hỗ trợ người dùng.",
+   "topic": 7
+  },
+  {
+   "word": "Carpet Tile",
+   "ipa": "/ˈkɑrpət taɪl/",
+   "meaning": "Gạch thảm",
+   "note": "Tấm thảm lót sàn hình vuông.",
+   "topic": 7
+  },
+  {
+   "word": "Ramp Access",
+   "ipa": "/ræmp ˈækˌsɛs/",
+   "meaning": "Lối đi dốc",
+   "note": "Lối dốc thay thế bậc thang.",
+   "topic": 7
+  },
+  {
+   "word": "Window Wall",
+   "ipa": "/ˈwɪndoʊ wɔl/",
+   "meaning": "Hệ thống vách kính lắp theo tầng",
+   "note": "Tường kính toàn phần gồm nhiều cửa.",
+   "topic": 7
+  },
+  {
+   "word": "Steel Frame",
+   "ipa": "/stil freɪm/",
+   "meaning": "Khung thép",
+   "note": "Khung cấu trúc từ vật liệu thép.",
+   "topic": 7
+  },
+  {
+   "word": "Annual Drill",
+   "ipa": "/ˈænjuəl drɪl/",
+   "meaning": "Diễn tập hàng năm",
+   "note": "Bài tập mô phỏng các tình huống khẩn cấp để đánh giá khả năng phản ứng.",
+   "topic": 27
+  },
+  {
+   "word": "Command Center",
+   "ipa": "/kəˈmænd ˈsɛnər/",
+   "meaning": "Trung tâm chỉ huy",
+   "note": "Địa điểm thực tế hoặc ảo để điều phối phản ứng sự cố.",
+   "topic": 27
+  },
+  {
+   "word": "Training Matrix",
+   "ipa": "/ˈtreɪnɪŋ ˈmeɪtrɪks/",
+   "meaning": "Ma trận đào tạo",
+   "note": "Bảng phân công trách nhiệm đào tạo",
+   "topic": 27
+  },
+  {
+   "word": "Incident Report",
+   "ipa": "/ˈɪnsədənt rɪˈpɔrt/",
+   "meaning": "Báo cáo sự cố",
+   "note": "Tài liệu ghi nhận sự cố để phân tích và cải tiến.",
+   "topic": 27
+  },
+  {
+   "word": "Facility Manager",
+   "ipa": "/fəˈsɪlɪti ˈmænɪʤər/",
+   "meaning": "Quản lý cơ sở vật chất",
+   "note": "Người phụ trách đảm bảo an toàn, kiểm tra và cập nhật kế hoạch phản ứng khẩn cấp tại cơ sở.",
+   "topic": 27
+  },
+  {
+   "word": "Escalation Matrix",
+   "ipa": "/ˌɛskəˈleɪʃən ˈmeɪtrɪks/",
+   "meaning": "Sơ đồ phân cấp việc báo cáo sự cố",
+   "note": "Hệ thống phân cấp báo cáo sự cố theo mức độ nghiêm trọng.",
+   "topic": 27
+  },
+  {
+   "word": "Floor Plan",
+   "ipa": "/flɔr plæn/",
+   "meaning": "Bản vẽ mặt bằng",
+   "note": "Bản vẽ kỹ thuật mô tả vị trí các không gian trong tòa nhà.",
+   "topic": 0
+  },
+  {
+   "word": "Net Lease",
+   "ipa": "/nɛt lis/",
+   "meaning": "Hợp đồng thuê ròng",
+   "note": "Khách thuê trả tiền thuê cơ bản cộng thêm một phần chi phí vận hành tòa nhà như thuế, bảo hiểm hoặc bảo trì.",
+   "topic": 0
+  },
+  {
+   "word": "Base Rent",
+   "ipa": "/beɪs rɛnt/",
+   "meaning": "Tiền thuê cơ bản",
+   "note": "Mức tiền thuê tối thiểu cố định không bao gồm các phụ phí vận hành hay điều chỉnh theo doanh thu.",
+   "topic": 0
+  },
+  {
+   "word": "Churn Rate",
+   "ipa": "/ʧərn reɪt/",
+   "meaning": "Tỷ lệ biến động chỗ ngồi / không gian",
+   "note": "Tỷ lệ thay đổi chỗ ngồi hoặc không gian theo thời gian.",
+   "topic": 0
+  },
+  {
+   "word": "Lease Term",
+   "ipa": "/lis tərm/",
+   "meaning": "Thời hạn thuê",
+   "note": "Khoảng thời gian hợp đồng thuê có hiệu lực, thường từ 1 đến 10 năm đối với mặt bằng thương mại.",
+   "topic": 0
+  },
+  {
+   "word": "Book Value",
+   "ipa": "/bʊk ˈvælju/",
+   "meaning": "Giá trị sổ sách",
+   "note": "Giá trị tài sản được ghi nhận trên báo cáo tài chính sau khi trừ khấu hao lũy kế.",
+   "topic": 0
+  },
+  {
+   "word": "Escalator",
+   "ipa": "/ˈɛskəˌleɪtər/",
+   "meaning": "Thang cuốn",
+   "note": "Thiết bị vận chuyển người theo chiều nghiêng.",
+   "topic": 1
+  },
+  {
+   "word": "Water Leak Detection",
+   "ipa": "/ˈwɔtər lik dɪˈtɛkʃən/",
+   "meaning": "Phát hiện rò rỉ nước",
+   "note": "Cảnh báo khi có rò rỉ hệ thống nước.",
+   "topic": 1
+  },
+  {
+   "word": "Transformer",
+   "ipa": "/trænsˈfɔrmər/",
+   "meaning": "Máy biến áp",
+   "note": "Thiết bị chuyển đổi điện áp.",
+   "topic": 1
+  },
+  {
+   "word": "Work Order",
+   "ipa": "/wərk ˈɔrdər/",
+   "meaning": "Lệnh công việc",
+   "note": "Tài liệu chỉ định nhiệm vụ bảo trì cụ thể.",
+   "topic": 1
+  },
+  {
+   "word": "Near Miss",
+   "ipa": "/nɪr mɪs/",
+   "meaning": "Sự cố suýt xảy ra",
+   "note": "Sự kiện có khả năng gây tai nạn nhưng đã tránh được.",
+   "topic": 1
+  },
+  {
+   "word": "CCTV System",
+   "ipa": "/ˈsiˌsiˈtiˌvi ˈsɪstəm/",
+   "meaning": "Hệ thống camera giám sát",
+   "note": "Giám sát hình ảnh qua camera an ninh.",
+   "topic": 1
+  },
+  {
+   "word": "Generator",
+   "ipa": "/ˈʤɛnərˌeɪtər/",
+   "meaning": "Máy phát điện",
+   "note": "Thiết bị tạo điện từ cơ năng.",
+   "topic": 3
+  },
+  {
+   "word": "Test Pen",
+   "ipa": "/tɛst pɛn/",
+   "meaning": "Bút thử điện",
+   "note": "Thiết bị kiểm tra có điện.",
+   "topic": 3
+  },
+  {
+   "word": "AUTO Mode",
+   "ipa": "/ˈɔtoʊ moʊd/",
+   "meaning": "Chế độ tự động",
+   "note": "Hệ thống hoạt động tự động.",
+   "topic": 3
+  },
+  {
+   "word": "Load Bank",
+   "ipa": "/loʊd bæŋk/",
+   "meaning": "Thiết bị tải giả",
+   "note": "Thiết bị mô phỏng tải cho thử nghiệm.",
+   "topic": 3
+  },
+  {
+   "word": "Lux Level",
+   "ipa": "/ləks ˈlɛvəl/",
+   "meaning": "Mức độ chiếu sáng",
+   "note": "Đơn vị đo cường độ ánh sáng.",
+   "topic": 3
+  },
+  {
+   "word": "Cable Tray",
+   "ipa": "/ˈkeɪbəl treɪ/",
+   "meaning": "Máng cáp",
+   "note": "Khay đỡ dây điện.",
+   "topic": 3
+  },
+  {
+   "word": "Cooling Tower",
+   "ipa": "/ˈkulɪŋ taʊər/",
+   "meaning": "Tháp giải nhiệt",
+   "note": "Thiết bị giải nhiệt cho nước trong hệ thống.",
+   "topic": 24
+  },
+  {
+   "word": "Centrifugal Pump",
+   "ipa": "/ˈsɛntrɪfˌjugəl pəmp/",
+   "meaning": "Bơm ly tâm",
+   "note": "Thiết bị bơm nước dựa trên lực ly tâm.",
+   "topic": 24
+  },
+  {
+   "word": "Gauge Glass",
+   "ipa": "/geɪʤ glæs/",
+   "meaning": "Ống đo mức nước",
+   "note": "Ống kiểm tra mực nước trong bình.",
+   "topic": 24
+  },
+  {
+   "word": "Alarm System",
+   "ipa": "/əˈlɑrm ˈsɪstəm/",
+   "meaning": "Hệ thống báo động",
+   "note": "Thiết bị phát cảnh báo khi có sự cố.",
+   "topic": 24
+  },
+  {
+   "word": "Control Panel",
+   "ipa": "/kənˈtroʊl ˈpænəl/",
+   "meaning": "Bảng điều khiển",
+   "note": "Bảng điều khiển hệ thống cơ điện.",
+   "topic": 24
+  },
+  {
+   "word": "Water Sampling",
+   "ipa": "/ˈwɔtər ˈsæmplɪŋ/",
+   "meaning": "Lấy mẫu nước",
+   "note": "Lấy mẫu nước để kiểm tra chất lượng.",
+   "topic": 24
+  },
+  {
+   "word": "Chiller",
+   "ipa": "/ˈʧɪlər/",
+   "meaning": "Máy làm lạnh nước",
+   "note": "Thiết bị sản xuất nước lạnh cho điều hòa.",
+   "topic": 31
+  },
+  {
+   "word": "Boiler",
+   "ipa": "/ˈbɔɪlər/",
+   "meaning": "Nồi hơi",
+   "note": "Thiết bị tạo hơi sử dụng trong sưởi ấm.",
+   "topic": 31
+  },
+  {
+   "word": "Circuit Breaker",
+   "ipa": "/ˈsərkət ˈbreɪkər/",
+   "meaning": "Cầu dao tự động",
+   "note": "Thiết bị ngắt dòng điện khi có sự cố.",
+   "topic": 31
+  },
+  {
+   "word": "Pump",
+   "ipa": "/pəmp/",
+   "meaning": "Máy bơm",
+   "note": "Thiết bị dùng để di chuyển chất lỏng.",
+   "topic": 31
+  },
+  {
+   "word": "Valve",
+   "ipa": "/vælv/",
+   "meaning": "Van",
+   "note": "Thiết bị điều chỉnh dòng chảy chất lỏng hoặc khí.",
+   "topic": 31
+  },
+  {
+   "word": "Refrigerant Leak Detection",
+   "ipa": "/rɪˈfrɪʤərənt lik dɪˈtɛkʃən/",
+   "meaning": "Phát hiện rò rỉ môi chất lạnh",
+   "note": "Kiểm tra rò rỉ gas làm lạnh trong hệ thống.",
+   "topic": 31
+  },
+  {
+   "word": "Fire Pump",
+   "ipa": "/faɪər pəmp/",
+   "meaning": "Bơm chữa cháy",
+   "note": "Thiết bị bơm nước cho hệ thống chữa cháy.",
+   "topic": 8
+  },
+  {
+   "word": "Smoke Detector",
+   "ipa": "/smoʊk dɪˈtɛktər/",
+   "meaning": "Đầu dò khói",
+   "note": "Thiết bị phát hiện khói trong không khí.",
+   "topic": 8
+  },
+  {
+   "word": "Fire Extinguisher",
+   "ipa": "/faɪər ɪkˈstɪŋgwɪʃər/",
+   "meaning": "Bình chữa cháy",
+   "note": "Thiết bị cầm tay dùng để dập lửa.",
+   "topic": 8
+  },
+  {
+   "word": "Fire Door",
+   "ipa": "/faɪər dɔr/",
+   "meaning": "Cửa chống cháy",
+   "note": "Cửa ngăn lửa lan rộng.",
+   "topic": 8
+  },
+  {
+   "word": "Dry Riser",
+   "ipa": "/draɪ ˈraɪzər/",
+   "meaning": "Ống tiếp nước khô",
+   "note": "Ống dẫn nước chữa cháy dùng trong các tòa nhà cao tầng.",
+   "topic": 8
+  },
+  {
+   "word": "Wet Riser",
+   "ipa": "/wɛt ˈraɪzər/",
+   "meaning": "Ống tiếp nước ướt",
+   "note": "Ống dẫn luôn chứa nước để sẵn sàng chữa cháy.",
+   "topic": 8
+  },
+  {
+   "word": "PA System",
+   "ipa": "/pɑ ˈsɪstəm/",
+   "meaning": "Hệ thống phát thanh công cộng",
+   "note": "Thiết bị phát thông báo âm thanh trong tòa nhà.",
+   "topic": 20
+  },
+  {
+   "word": "Sump Pump",
+   "ipa": "/səmp pəmp/",
+   "meaning": "Máy bơm hố thu",
+   "note": "Thiết bị bơm nước từ hố thu ra ngoài.",
+   "topic": 20
+  },
+  {
+   "word": "Drain Trap",
+   "ipa": "/dreɪn træp/",
+   "meaning": "Bẫy thoát nước",
+   "note": "Bộ phận giữ nước để ngăn mùi từ hệ thống cống.",
+   "topic": 20
+  },
+  {
+   "word": "Lift Motor",
+   "ipa": "/lɪft ˈmoʊtər/",
+   "meaning": "Động cơ thang máy",
+   "note": "Thiết bị tạo lực nâng cho thang máy.",
+   "topic": 20
+  },
+  {
+   "word": "Water Meter",
+   "ipa": "/ˈwɔtər ˈmitər/",
+   "meaning": "Đồng hồ nước",
+   "note": "Thiết bị đo lượng nước tiêu thụ.",
+   "topic": 20
+  },
+  {
+   "word": "Grease Trap",
+   "ipa": "/gris træp/",
+   "meaning": "Bẫy mỡ",
+   "note": "Thiết bị tách dầu mỡ khỏi nước thải.",
+   "topic": 20
+  },
+  {
+   "word": "AV Rack",
+   "ipa": "/ˌeɪˈvi ræk/",
+   "meaning": "Tủ thiết bị AV",
+   "note": "Tủ chứa các thiết bị AV.",
+   "topic": 19
+  },
+  {
+   "word": "AV Program",
+   "ipa": "/ˌeɪˈvi ˈproʊˌgræm/",
+   "meaning": "Chương trình AV",
+   "note": "Chương trình sử dụng thiết bị nghe nhìn.",
+   "topic": 19
+  },
+  {
+   "word": "AV Operations",
+   "ipa": "/ˌeɪˈvi ˌɑpərˈeɪʃənz/",
+   "meaning": "Vận hành AV",
+   "note": "Vận hành và quản lý thiết bị AV.",
+   "topic": 19
+  },
+  {
+   "word": "Speaker System",
+   "ipa": "/ˈspikər ˈsɪstəm/",
+   "meaning": "Hệ thống loa",
+   "note": "Thiết bị phát âm thanh.",
+   "topic": 19
+  },
+  {
+   "word": "Signal Routing",
+   "ipa": "/ˈsɪgnəl ˈrutɪŋ/",
+   "meaning": "Định tuyến tín hiệu",
+   "note": "Điều hướng tín hiệu AV đến thiết bị cần thiết.",
+   "topic": 19
+  },
+  {
+   "word": "Audio Amplifier",
+   "ipa": "/ˈɑdiˌoʊ ˈæmpləˌfaɪər/",
+   "meaning": "Bộ khuếch đại âm thanh",
+   "note": "Thiết bị tăng cường tín hiệu âm thanh.",
+   "topic": 19
+  },
+  {
+   "word": "Floor Drain",
+   "ipa": "/flɔr dreɪn/",
+   "meaning": "Miệng thoát nước sàn",
+   "note": "Thiết bị thoát nước trên bề mặt sàn.",
+   "topic": 32
+  },
+  {
+   "word": "Booster Pump",
+   "ipa": "/ˈbustər pəmp/",
+   "meaning": "Máy bơm tăng áp",
+   "note": "Thiết bị tăng áp lực nước trong hệ thống.",
+   "topic": 32
+  },
+  {
+   "word": "Water Heater",
+   "ipa": "/ˈwɔtər ˈhitər/",
+   "meaning": "Bình nước nóng",
+   "note": "Thiết bị đun nóng nước sử dụng.",
+   "topic": 32
+  },
+  {
+   "word": "Overflow Pipe",
+   "ipa": "/ˌoʊvərˈfloʊ paɪp/",
+   "meaning": "Ống chống tràn",
+   "note": "Ống xả nước khi bồn chứa quá đầy.",
+   "topic": 32
+  },
+  {
+   "word": "Water Storage Tank",
+   "ipa": "/ˈwɔtər ˈstɔrɪʤ tæŋk/",
+   "meaning": "Bồn chứa nước",
+   "note": "Thiết bị chứa nước cấp cho tòa nhà.",
+   "topic": 32
+  },
+  {
+   "word": "Pressure Reducing Valve",
+   "ipa": "/ˈprɛʃər rɪˈdusɪŋ vælv/",
+   "meaning": "Van giảm áp",
+   "note": "Thiết bị điều chỉnh áp lực nước đầu ra.",
+   "topic": 32
+  },
+  {
+   "word": "Door Closer",
+   "ipa": "/dɔr ˈkloʊzər/",
+   "meaning": "Bộ đóng cửa tự động",
+   "note": "Thiết bị hỗ trợ đóng cửa từ từ.",
+   "topic": 30
+  },
+  {
+   "word": "Paint Finish",
+   "ipa": "/peɪnt ˈfɪnɪʃ/",
+   "meaning": "Lớp sơn hoàn thiện",
+   "note": "Lớp sơn cuối cùng hoàn thiện bề mặt.",
+   "topic": 30
+  },
+  {
+   "word": "Door Operator",
+   "ipa": "/dɔr ˈɑpərˌeɪtər/",
+   "meaning": "Bộ điều khiển cửa thang máy",
+   "note": "Thiết bị mở/đóng cửa tự động.",
+   "topic": 30
+  },
+  {
+   "word": "Ceiling Tiles",
+   "ipa": "/ˈsilɪŋ taɪlz/",
+   "meaning": "Tấm trần",
+   "note": "Vật liệu hoàn thiện bề mặt trần.",
+   "topic": 30
+  },
+  {
+   "word": "Elevator Shaft",
+   "ipa": "/ˈɛləˌveɪtər ʃæft/",
+   "meaning": "Giếng thang máy",
+   "note": "Không gian dọc nơi thang máy di chuyển.",
+   "topic": 30
+  },
+  {
+   "word": "Elevator Brake",
+   "ipa": "/ˈɛləˌveɪtər breɪk/",
+   "meaning": "Phanh thang máy",
+   "note": "Thiết bị hãm thang máy khi dừng.",
+   "topic": 30
+  },
+  {
+   "word": "Pest",
+   "ipa": "/pɛst/",
+   "meaning": "Sinh vật / Dịch hại gây hại",
+   "note": "Động vật hoặc côn trùng gây hại đến con người, thực phẩm hoặc cơ sở vật chất.",
+   "topic": 12
+  },
+  {
+   "word": "Bed Bug",
+   "ipa": "/bɛd bəg/",
+   "meaning": "Rệp giường",
+   "note": "Côn trùng hút máu sống trong đồ nội thất, đặc biệt là giường.",
+   "topic": 12
+  },
+  {
+   "word": "Rub Marks",
+   "ipa": "/rəb mɑrks/",
+   "meaning": "Dấu vết cọ xát",
+   "note": "Dấu hiệu thường thấy của chuột dọc theo tường.",
+   "topic": 12
+  },
+  {
+   "word": "Glue Trap",
+   "ipa": "/glu træp/",
+   "meaning": "Bẫy keo",
+   "note": "Bẫy dính để bắt chuột hoặc côn trùng.",
+   "topic": 12
+  },
+  {
+   "word": "Entry Point",
+   "ipa": "/ˈɛntri pɔɪnt/",
+   "meaning": "Điểm xâm nhập",
+   "note": "Khe hở, vết nứt nơi sâu bọ có thể vào.",
+   "topic": 12
+  },
+  {
+   "word": "Rodent Trap",
+   "ipa": "/ˈroʊdənt træp/",
+   "meaning": "Bẫy chuột",
+   "note": "Thiết bị bắt chuột cơ học hoặc dính.",
+   "topic": 12
+  },
+  {
+   "word": "Blade Guard",
+   "ipa": "/bleɪd gɑrd/",
+   "meaning": "Bảo vệ lưỡi cắt",
+   "note": "Thiết bị an toàn gắn vào lưỡi máy cắt cỏ.",
+   "topic": 18
+  },
+  {
+   "word": "String Trimmer",
+   "ipa": "/strɪŋ ˈtrɪmər/",
+   "meaning": "Máy tỉa cỏ dây",
+   "note": "Máy cầm tay để tỉa cỏ ở mép đường.",
+   "topic": 18
+  },
+  {
+   "word": "Pruning Shears",
+   "ipa": "/ˈprunɪŋ ʃirz/",
+   "meaning": "Kéo tỉa cây",
+   "note": "Dùng để tỉa cành nhỏ.",
+   "topic": 18
+  },
+  {
+   "word": "Turf Renovation",
+   "ipa": "/tərf ˌrɛnəˈveɪʃən/",
+   "meaning": "Cải tạo thảm cỏ",
+   "note": "Phục hồi bằng cách thông khí, gieo hạt, bón phân.",
+   "topic": 18
+  },
+  {
+   "word": "Sod Installation",
+   "ipa": "/sɑd ˌɪnstəˈleɪʃən/",
+   "meaning": "Lắp đặt cỏ cuộn",
+   "note": "Trải thảm cỏ cuộn lên đất.",
+   "topic": 18
+  },
+  {
+   "word": "Lime Application",
+   "ipa": "/laɪm ˌæpləˈkeɪʃən/",
+   "meaning": "Bón vôi",
+   "note": "Điều chỉnh độ pH của đất.",
+   "topic": 18
+  },
+  {
+   "word": "Wet Mop",
+   "ipa": "/wɛt mɑp/",
+   "meaning": "Cây lau ướt",
+   "note": "Dụng cụ lau ướt sàn nhà.",
+   "topic": 2
+  },
+  {
+   "word": "Dust Mop",
+   "ipa": "/dəst mɑp/",
+   "meaning": "Chổi lau bụi",
+   "note": "Dụng cụ lau bụi khô trên sàn.",
+   "topic": 2
+  },
+  {
+   "word": "Disinfectant",
+   "ipa": "/dɪsɪnˈfɛktənt/",
+   "meaning": "Chất khử trùng",
+   "note": "Hóa chất tiêu diệt vi khuẩn và vi rút.",
+   "topic": 2
+  },
+  {
+   "word": "Waste Bin",
+   "ipa": "/weɪst bɪn/",
+   "meaning": "Thùng rác",
+   "note": "Dụng cụ chứa rác.",
+   "topic": 2
+  },
+  {
+   "word": "Trash Bag",
+   "ipa": "/træʃ bæg/",
+   "meaning": "Túi rác",
+   "note": "Túi lót thùng rác.",
+   "topic": 2
+  },
+  {
+   "word": "Job Cards",
+   "ipa": "/ʤɑb kɑrdz/",
+   "meaning": "Thẻ công việc",
+   "note": "Thẻ mô tả nhiệm vụ cụ thể được giao cho nhân viên.",
+   "topic": 2
+  },
+  {
+   "word": "Palm Tree",
+   "ipa": "/pɑm tri/",
+   "meaning": "Cây cọ",
+   "note": "Loài cọ nhỏ thích hợp trồng trong nhà, mang tính thẩm mỹ cao.",
+   "topic": 22
+  },
+  {
+   "word": "Green Wall",
+   "ipa": "/grin wɔl/",
+   "meaning": "Tường cây xanh",
+   "note": "Tường trồng cây thật trong nhà, nâng cao hình ảnh và môi trường sống.",
+   "topic": 22
+  },
+  {
+   "word": "LEED Credit",
+   "ipa": "/lid ˈkrɛdɪt/",
+   "meaning": "Điểm LEED",
+   "note": "Điểm chứng nhận công trình xanh đạt được nhờ tường cây hoặc máy tạo hương.",
+   "topic": 22
+  },
+  {
+   "word": "Plant Rental",
+   "ipa": "/plænt ˈrɛntəl/",
+   "meaning": "Thuê cây",
+   "note": "Dịch vụ cho thuê cây cảnh bao gồm chăm sóc định kỳ.",
+   "topic": 22
+  },
+  {
+   "word": "Holiday Decor",
+   "ipa": "/ˈhɑlɪˌdeɪ ˈdeɪkɔr/",
+   "meaning": "Trang trí ngày lễ",
+   "note": "Trang trí theo mùa như cây thông, vòng hoa, phục vụ mục đích lễ hội.",
+   "topic": 22
+  },
+  {
+   "word": "Seasonal Color",
+   "ipa": "/ˈsizənəl ˈkələr/",
+   "meaning": "Màu sắc theo mùa",
+   "note": "Thay đổi cây và hoa theo mùa để tạo điểm nhấn thẩm mỹ.",
+   "topic": 22
+  },
+  {
+   "word": "Preventive Maintenance",
+   "ipa": "/prɪˈvɛnɪv ˈmeɪntənəns/",
+   "meaning": "Bảo trì phòng ngừa",
+   "note": "Bảo dưỡng định kỳ để ngăn ngừa hỏng hóc và kéo dài tuổi thọ.",
+   "topic": 11
+  },
+  {
+   "word": "Boom Gate",
+   "ipa": "/bum geɪt/",
+   "meaning": "Cổng nâng tự động",
+   "note": "Thanh chắn điều khiển vào ra bãi đỗ xe.",
+   "topic": 11
+  },
+  {
+   "word": "Speed Bump",
+   "ipa": "/spid bəmp/",
+   "meaning": "Gờ giảm tốc",
+   "note": "Gờ nổi trên đường để giảm tốc độ xe.",
+   "topic": 11
+  },
+  {
+   "word": "Shade Sail",
+   "ipa": "/ʃeɪd seɪl/",
+   "meaning": "Mái che bãi xe",
+   "note": "Mái vải hoặc kim loại để che nắng cho xe.",
+   "topic": 11
+  },
+  {
+   "word": "Parking Rate",
+   "ipa": "/ˈpɑrkɪŋ reɪt/",
+   "meaning": "Giá đỗ xe",
+   "note": "Mức phí áp dụng cho các hình thức đỗ xe khác nhau.",
+   "topic": 11
+  },
+  {
+   "word": "Valet Driver",
+   "ipa": "/væˈleɪ ˈdraɪvər/",
+   "meaning": "Tài xế đỗ xe",
+   "note": "Nhân viên chuyên đỗ và trả xe cho khách.",
+   "topic": 11
+  },
+  {
+   "word": "Postal Code",
+   "ipa": "/ˈpoʊstəl koʊd/",
+   "meaning": "Mã bưu chính",
+   "note": "Dãy số dùng để xác định khu vực giao nhận thư/bưu phẩm.",
+   "topic": 16
+  },
+  {
+   "word": "Inbound Mail",
+   "ipa": "/ˌɪnˈbaʊnd meɪl/",
+   "meaning": "Thư đến",
+   "note": "Thư hoặc bưu phẩm được nhận từ bên ngoài.",
+   "topic": 16
+  },
+  {
+   "word": "Mail Sorting",
+   "ipa": "/meɪl ˈsɔrtɪŋ/",
+   "meaning": "Phân loại thư",
+   "note": "Quy trình phân chia thư từ theo địa chỉ hoặc người nhận.",
+   "topic": 16
+  },
+  {
+   "word": "Sorting Rack",
+   "ipa": "/ˈsɔrtɪŋ ræk/",
+   "meaning": "Kệ phân loại",
+   "note": "Giá/kệ dùng để sắp xếp thư theo bộ phận hoặc người nhận.",
+   "topic": 16
+  },
+  {
+   "word": "Bulk Mailing",
+   "ipa": "/bəlk ˈmeɪlɪŋ/",
+   "meaning": "Gửi thư hàng loạt",
+   "note": "Gửi nhiều thư hoặc bưu phẩm cùng lúc.",
+   "topic": 16
+  },
+  {
+   "word": "Pick-up Time",
+   "ipa": "/ˈpɪˌkəp taɪm/",
+   "meaning": "Thời gian lấy hàng",
+   "note": "Thời điểm người vận chuyển đến nhận thư.",
+   "topic": 16
+  },
+  {
+   "word": "Log book",
+   "ipa": "/lɔg bʊk/",
+   "meaning": "Sổ ghi chép",
+   "note": "Sổ ghi thông tin giao nhận/ghi chú nội bộ.",
+   "topic": 10
+  },
+  {
+   "word": "Store away",
+   "ipa": "/stɔr əˈweɪ/",
+   "meaning": "Lưu trữ vào nơi an toàn",
+   "note": "Đưa hành lý hoặc vật dụng vào kho cất giữ.",
+   "topic": 10
+  },
+  {
+   "word": "Found item",
+   "ipa": "/faʊnd ˈaɪtəm/",
+   "meaning": "Vật bị thất lạc đã tìm thấy",
+   "note": "Đồ vật bị lạc đã được lưu giữ tại quầy L&F.",
+   "topic": 10
+  },
+  {
+   "word": "Log number",
+   "ipa": "/lɔg ˈnəmbər/",
+   "meaning": "Số ghi trong sổ nhật ký",
+   "note": "Mã số của vật dụng ghi nhận trong sổ L&F.",
+   "topic": 10
+  },
+  {
+   "word": "Luggage tag",
+   "ipa": "/ˈləgɪʤ tæg/",
+   "meaning": "Thẻ hành lý",
+   "note": "Nhãn dán nhận diện hành lý.",
+   "topic": 10
+  },
+  {
+   "word": "Garage sale",
+   "ipa": "/gərɑʒ seɪl/",
+   "meaning": "Bán thanh lý đồ cũ",
+   "note": "Bán vật dụng tồn kho hoặc không sử dụng.",
+   "topic": 10
+  },
+  {
+   "word": "Name tags",
+   "ipa": "/neɪm tægz/",
+   "meaning": "Thẻ tên",
+   "note": "Thẻ định danh cho khách tham dự sự kiện.",
+   "topic": 17
+  },
+  {
+   "word": "Guest list",
+   "ipa": "/gɛst lɪst/",
+   "meaning": "Danh sách khách mời",
+   "note": "Danh sách người được mời hoặc đăng ký tham dự.",
+   "topic": 17
+  },
+  {
+   "word": "Event flow",
+   "ipa": "/ɪˈvɛnt floʊ/",
+   "meaning": "Trình tự diễn biến sự kiện",
+   "note": "Trình tự hoạt động theo thời gian trong sự kiện.",
+   "topic": 17
+  },
+  {
+   "word": "Event setup",
+   "ipa": "/ɪˈvɛnt ˈsɛˌtəp/",
+   "meaning": "Chuẩn bị sự kiện",
+   "note": "Sắp xếp bàn ghế, vật dụng, thiết bị cho sự kiện.",
+   "topic": 17
+  },
+  {
+   "word": "Stage setup",
+   "ipa": "/steɪʤ ˈsɛˌtəp/",
+   "meaning": "Lắp đặt sân khấu",
+   "note": "Chuẩn bị khu vực trình bày hoặc phát biểu.",
+   "topic": 17
+  },
+  {
+   "word": "Meeting room",
+   "ipa": "/ˈmitɪŋ rum/",
+   "meaning": "Phòng họp",
+   "note": "Phòng tổ chức họp nội bộ hoặc khách hàng.",
+   "topic": 17
+  },
+  {
+   "word": "Earth Hour",
+   "ipa": "/ərθ aʊər/",
+   "meaning": "Giờ Trái Đất",
+   "note": "Chiến dịch tắt điện để nâng cao nhận thức về biến đổi khí hậu.",
+   "topic": 14
+  },
+  {
+   "word": "Carpool Day",
+   "ipa": "/ˈkɑrˌpul deɪ/",
+   "meaning": "Ngày đi chung xe",
+   "note": "Khuyến khích chia sẻ phương tiện để giảm phát thải.",
+   "topic": 14
+  },
+  {
+   "word": "LED Lighting",
+   "ipa": "/lɛd ˈlaɪtɪŋ/",
+   "meaning": "Đèn LED",
+   "note": "Thiết bị chiếu sáng tiết kiệm điện và tuổi thọ cao.",
+   "topic": 14
+  },
+  {
+   "word": "Green Building",
+   "ipa": "/grin ˈbɪldɪŋ/",
+   "meaning": "Tòa nhà xanh",
+   "note": "Công trình được thiết kế và xây dựng thân thiện với môi trường và tiết kiệm tài nguyên.",
+   "topic": 14
+  },
+  {
+   "word": "Lighting Zoning",
+   "ipa": "/ˈlaɪtɪŋ ˈzoʊnɪŋ/",
+   "meaning": "Phân vùng chiếu sáng",
+   "note": "Tối ưu hóa tiêu thụ điện bằng cách chiếu sáng theo khu vực sử dụng.",
+   "topic": 14
+  },
+  {
+   "word": "Carbon Footprint",
+   "ipa": "/ˈkɑrbən ˈfʊtˌprɪnt/",
+   "meaning": "Dấu chân carbon",
+   "note": "Lượng khí nhà kính (đặc biệt là CO₂) thải ra từ các hoạt động của cá nhân, tổ chức hoặc sản phẩm.",
+   "topic": 14
+  },
+  {
+   "word": "Energy Audit",
+   "ipa": "/ˈɛnərʤi ˈɔdɪt/",
+   "meaning": "Kiểm toán năng lượng",
+   "note": "Quá trình phân tích việc sử dụng năng lượng để xác định cơ hội tiết kiệm.",
+   "topic": 15
+  },
+  {
+   "word": "Carbon Offset",
+   "ipa": "/ˈkɑrbən ˈɔfˌsɛt/",
+   "meaning": "Bù đắp carbon",
+   "note": "Biện pháp như trồng cây hoặc đầu tư năng lượng sạch để bù lượng CO2 đã phát thải.",
+   "topic": 15
+  },
+  {
+   "word": "Passive Design",
+   "ipa": "/ˈpæsɪv dɪˈzaɪn/",
+   "meaning": "Thiết kế thụ động",
+   "note": "Thiết kế tối ưu sử dụng năng lượng tự nhiên như ánh sáng và gió.",
+   "topic": 15
+  },
+  {
+   "word": "Embodied Carbon",
+   "ipa": "/ɪmˈbɑdid ˈkɑrbən/",
+   "meaning": "Carbon nội tại",
+   "note": "Lượng CO2 phát thải trong toàn bộ vòng đời của vật liệu xây dựng.",
+   "topic": 15
+  },
+  {
+   "word": "Breakdown Voltage",
+   "ipa": "/ˈbreɪkˌdaʊn ˈvoʊltɪʤ/",
+   "meaning": "Điện áp đánh thủng",
+   "note": "Tiêu chí xác định hiệu quả cách điện của dầu máy.",
+   "topic": 15
+  },
+  {
+   "word": "Emission Standards",
+   "ipa": "/ɪˈmɪʃən ˈstændərdz/",
+   "meaning": "Tiêu chuẩn khí thải",
+   "note": "Giới hạn khí độc hại được phép thải ra môi trường.",
+   "topic": 15
+  },
+  {
+   "word": "Bad Debt",
+   "ipa": "/bæd dɛt/",
+   "meaning": "Nợ xấu",
+   "note": "Các khoản nợ không thể thu hồi",
+   "topic": 5
+  },
+  {
+   "word": "Due Date",
+   "ipa": "/du deɪt/",
+   "meaning": "Ngày đến hạn",
+   "note": "Thời hạn cuối cùng để thanh toán hóa đơn",
+   "topic": 5
+  },
+  {
+   "word": "Per Diem",
+   "ipa": "/pər dim/",
+   "meaning": "Phụ cấp công tác",
+   "note": "Khoản tiền công ty hỗ trợ mỗi ngày công tác",
+   "topic": 5
+  },
+  {
+   "word": "Asset Tag",
+   "ipa": "/ˈæˌsɛt tæg/",
+   "meaning": "Thẻ tài sản",
+   "note": "Mã định danh vật lý của tài sản",
+   "topic": 5
+  },
+  {
+   "word": "Staff Cost",
+   "ipa": "/stæf kɔst/",
+   "meaning": "Chi phí nhân viên",
+   "note": "Tổng chi phí trả lương và phúc lợi cho nhân viên",
+   "topic": 5
+  },
+  {
+   "word": "Tax Return",
+   "ipa": "/tæks rɪˈtərn/",
+   "meaning": "Tờ khai thuế",
+   "note": "Tài liệu kê khai thuế để nộp cho cơ quan thuế",
+   "topic": 5
+  },
+  {
+   "word": "Smart Meter",
+   "ipa": "/smɑrt ˈmitər/",
+   "meaning": "Công tơ điện thông minh",
+   "note": "Thiết bị đo đếm năng lượng có thể gửi dữ liệu theo thời gian thực và hỗ trợ phân tích tiêu thụ.",
+   "topic": 6
+  },
+  {
+   "word": "Digital Twin",
+   "ipa": "/ˈdɪʤɪtəl twɪn/",
+   "meaning": "Bản sao kỹ thuật số",
+   "note": "Mô hình kỹ thuật số phản ánh chính xác các đặc điểm và trạng thái của một hệ thống vật lý thực tế.",
+   "topic": 6
+  },
+  {
+   "word": "Access Badge",
+   "ipa": "/ˈækˌsɛs bæʤ/",
+   "meaning": "Thẻ ra vào",
+   "note": "Thẻ nhận dạng dùng để kiểm soát quyền truy cập vào các khu vực cụ thể.",
+   "topic": 6
+  },
+  {
+   "word": "Barrier Gate",
+   "ipa": "/ˈbɛriər geɪt/",
+   "meaning": "Cổng chắn",
+   "note": "Thiết bị kiểm soát ra vào bằng cách nâng/hạ thanh chắn.",
+   "topic": 6
+  },
+  {
+   "word": "Duress Alarm",
+   "ipa": "/ˈdʊrɛs əˈlɑrm/",
+   "meaning": "Báo động khẩn cấp",
+   "note": "Thiết bị cảnh báo khẩn cấp khi xảy ra sự cố hoặc nguy hiểm.",
+   "topic": 6
+  },
+  {
+   "word": "Panic Button",
+   "ipa": "/ˈpænɪk ˈbətən/",
+   "meaning": "Nút báo động khẩn cấp",
+   "note": "Thiết bị kích hoạt cảnh báo ngay lập tức trong tình huống nguy hiểm.",
+   "topic": 6
+  },
+  {
+   "word": "Spill Kit",
+   "ipa": "/spɪl kɪt/",
+   "meaning": "Bộ dụng cụ xử lý sự cố tràn",
+   "note": "Dụng cụ khẩn cấp để xử lý hóa chất tràn.",
+   "topic": 4
+  },
+  {
+   "word": "Drain Mat",
+   "ipa": "/dreɪn mæt/",
+   "meaning": "Tấm chắn cống",
+   "note": "Thảm che cống để chặn dòng tràn.",
+   "topic": 4
+  },
+  {
+   "word": "Bund Wall",
+   "ipa": "/bənd wɔl/",
+   "meaning": "Tường chắn tràn",
+   "note": "Tường xây bao quanh khu vực chứa hóa chất.",
+   "topic": 4
+  },
+  {
+   "word": "Fire Drill",
+   "ipa": "/faɪər drɪl/",
+   "meaning": "Diễn tập phòng cháy",
+   "note": "Buổi huấn luyện thực hành sơ tán và xử lý khi có cháy.",
+   "topic": 4
+  },
+  {
+   "word": "Fire Safety",
+   "ipa": "/faɪər ˈseɪfti/",
+   "meaning": "An toàn phòng cháy",
+   "note": "Các biện pháp phòng chống cháy nổ.",
+   "topic": 4
+  },
+  {
+   "word": "Food safety",
+   "ipa": "/fud ˈseɪfti/",
+   "meaning": "An toàn thực phẩm",
+   "note": "Các biện pháp và thực hành để đảm bảo thực phẩm an toàn cho tiêu thụ và không gây hại cho sức khỏe",
+   "topic": 4
+  },
+  {
+   "word": "Spend Analysis",
+   "ipa": "/spɛnd æˈnælɪsɪs/",
+   "meaning": "Phân tích chi tiêu",
+   "note": "Quá trình thu thập, làm sạch, phân loại và phân tích dữ liệu chi tiêu để giảm chi phí mua sắm và nâng cao hiệu quả.",
+   "topic": 21
+  },
+  {
+   "word": "Termination Clause",
+   "ipa": "/tərməˈneɪʃən klɔz/",
+   "meaning": "Điều khoản chấm dứt hợp đồng",
+   "note": "Quy định điều kiện và thời hạn chấm dứt hợp đồng.",
+   "topic": 21
+  },
+  {
+   "word": "Procurement Planning",
+   "ipa": "/proʊˈkjʊrmənt ˈplænɪŋ/",
+   "meaning": "Lập kế hoạch mua sắm",
+   "note": "Quy trình xác định, tổng hợp yêu cầu và lập kế hoạch thời gian mua hàng để đảm bảo hàng hóa và dịch vụ sẵn sàng đúng lúc.",
+   "topic": 21
+  },
+  {
+   "word": "Compliance",
+   "ipa": "/kəmˈplaɪəns/",
+   "meaning": "Tuân thủ",
+   "note": "Đảm bảo các hoạt động phù hợp với quy định và chính sách.",
+   "topic": 21
+  },
+  {
+   "word": "Sustainability",
+   "ipa": "/səˌsteɪnəˈbɪlɪti/",
+   "meaning": "Phát triển bền vững",
+   "note": "Khả năng duy trì và phát triển lâu dài mà không gây tổn hại đến môi trường, xã hội và nền kinh tế.",
+   "topic": 21
+  },
+  {
+   "word": "Cost Savings",
+   "ipa": "/kɔst ˈseɪvɪŋz/",
+   "meaning": "Tiết kiệm chi phí",
+   "note": "Giảm chi tiêu thông qua chiến lược mua sắm hiệu quả.",
+   "topic": 29
+  },
+  {
+   "word": "Incumbent Vendor",
+   "ipa": "/ˌɪnˈkəmbənt ˈvɛndər/",
+   "meaning": "Nhà thầu hiện tại",
+   "note": "Đơn vị nhà thầu hiện đang nắm giữ một vị trí, chức vụ hoặc nhiệm vụ cụ thể.",
+   "topic": 29
+  },
+  {
+   "word": "Budget",
+   "ipa": "/ˈbəʤɪt/",
+   "meaning": "Ngân sách",
+   "note": "Kế hoạch tài chính chi tiết được lập trước cho một khoảng thời gian cụ thể, thường là một năm tài chính.",
+   "topic": 29
+  },
+  {
+   "word": "Sourcing",
+   "ipa": "/ˈsɔrsɪŋ/",
+   "meaning": "Tìm nguồn cung ứng",
+   "note": "Quy trình tìm kiếm và lựa chọn nhà cung cấp hàng hóa hoặc dịch vụ.",
+   "topic": 29
+  },
+  {
+   "word": "Procurement",
+   "ipa": "/proʊˈkjʊrmənt/",
+   "meaning": "Mua sắm",
+   "note": "Quá trình thu mua hàng hóa hoặc dịch vụ cho tổ chức.",
+   "topic": 29
+  },
+  {
+   "word": "Deal Summary",
+   "ipa": "/dil ˈsəməri/",
+   "meaning": "Tóm tắt thỏa thuận",
+   "note": "Tóm tắt ngắn gọn về các điều khoản, điều kiện và thông tin quan trọng của một dự án, thỏa thuận kinh doanh hoặc hợp đồng.",
+   "topic": 25
+  },
+  {
+   "word": "Taxable Amount",
+   "ipa": "/ˈtæksəbəl əˈmaʊnt/",
+   "meaning": "Số tiền chịu thuế",
+   "note": "Phần thu nhập hoặc giá trị tài sản chịu thuế sau khi đã áp dụng các khoản khấu trừ, miễn giảm và điều chỉnh hợp pháp",
+   "topic": 25
+  },
+  {
+   "word": "Delivery Model",
+   "ipa": "/dɪˈlɪvəri ˈmɑdəl/",
+   "meaning": "Mô hình cung cấp dịch vụ",
+   "note": "Bảng cấu trúc mô tả cách thức một tổ chức cung cấp sản phẩm hoặc dịch vụ cho khách hàng của mình.",
+   "topic": 25
+  },
+  {
+   "word": "Reverse Auction",
+   "ipa": "/rɪˈvərs ˈɔkʃən/",
+   "meaning": "Đấu giá ngược",
+   "note": "Loại hình đấu giá trong đó các nhà cung cấp cạnh tranh để cung cấp dịch vụ/hàng hóa với giá giảm dần.",
+   "topic": 25
+  },
+  {
+   "word": "Pricing benchmark",
+   "ipa": "/ˈpraɪsɪŋ ˈbɛnʧˌmɑrk/",
+   "meaning": "So sánh giá",
+   "note": "So sánh giá cả của sản phẩm hoặc dịch vụ với các mức giá trên thị trường hoặc trong ngành.",
+   "topic": 25
+  },
+  {
+   "word": "Savings Tracker",
+   "ipa": "/ˈseɪvɪŋz ˈtrækər/",
+   "meaning": "Công cụ theo dõi tiết kiệm",
+   "note": "Công cụ ghi nhận tiết kiệm chi phí trong hoạt động mua sắm.",
+   "topic": 28
+  },
+  {
+   "word": "Vendor Selection",
+   "ipa": "/ˈvɛndər səˈlɛkʃən/",
+   "meaning": "Lựa chọn nhà cung cấp",
+   "note": "Đánh giá và lựa chọn nhà cung cấp phù hợp.",
+   "topic": 28
+  },
+  {
+   "word": "Digital Signature",
+   "ipa": "/ˈdɪʤɪtəl ˈsɪgnəʧər/",
+   "meaning": "Chữ ký số",
+   "note": "Quy trình ký kết hợp đồng trực tuyến đảm bảo pháp lý.",
+   "topic": 28
+  },
+  {
+   "word": "Sourcing Template",
+   "ipa": "/ˈsɔrsɪŋ ˈtɛmplət/",
+   "meaning": "Biểu mẫu mua sắm",
+   "note": "Biểu mẫu chuẩn hỗ trợ quá trình lựa chọn nhà cung cấp.",
+   "topic": 28
+  },
+  {
+   "word": "Weight",
+   "ipa": "/weɪt/",
+   "meaning": "Tỉ trọng",
+   "note": "Giá trị số được gán cho mỗi tiêu chí (criteria) để phản ánh tầm quan trọng tương đối của nó so với các tiêu chí khác",
+   "topic": 28
+  },
+  {
+   "word": "Alliance",
+   "ipa": "/əˈlaɪəns/",
+   "meaning": "Liên minh",
+   "note": "Thỏa thuận hợp tác giữa hai hoặc nhiều tổ chức để chia sẻ nguồn lực và đạt được mục tiêu chung.",
+   "topic": 28
+  },
+  {
+   "word": "Job Rotation",
+   "ipa": "/ʤɑb roʊˈteɪʃən/",
+   "meaning": "Luân chuyển công việc",
+   "note": "Chính sách cho phép nhân viên thử sức ở nhiều vai trò khác nhau.",
+   "topic": 13
+  },
+  {
+   "word": "Exit Interview",
+   "ipa": "/ˈɛksət ˈɪntərvˌju/",
+   "meaning": "Phỏng vấn thôi việc",
+   "note": "Cuộc trao đổi với nhân viên nghỉ việc để lấy phản hồi.",
+   "topic": 13
+  },
+  {
+   "word": "Job Evaluation",
+   "ipa": "/ʤɑb ɪˌvæljuˈeɪʃən/",
+   "meaning": "Đánh giá công việc",
+   "note": "Phân tích và xác định giá trị của công việc trong tổ chức.",
+   "topic": 13
+  },
+  {
+   "word": "Job Description",
+   "ipa": "/ʤɑb dɪˈskrɪpʃən/",
+   "meaning": "Mô tả công việc",
+   "note": "Tài liệu nêu rõ nhiệm vụ, yêu cầu và kỹ năng cần thiết cho một vị trí.",
+   "topic": 13
+  },
+  {
+   "word": "Global Mobility",
+   "ipa": "/ˈgloʊbəl moʊˈbɪlɪti/",
+   "meaning": "Điều động nhân sự toàn cầu",
+   "note": "Chính sách và quy trình điều chuyển nhân viên giữa các quốc gia.",
+   "topic": 13
+  },
+  {
+   "word": "Leave Management",
+   "ipa": "/liv ˈmænɪʤmənt/",
+   "meaning": "Quản lý nghỉ phép",
+   "note": "Theo dõi và phê duyệt các loại nghỉ của nhân viên.",
+   "topic": 13
+  },
+  {
+   "word": "Labor Law",
+   "ipa": "/ˈleɪbər lɔ/",
+   "meaning": "Luật lao động",
+   "note": "Hệ thống quy định pháp luật điều chỉnh quan hệ giữa người lao động và người sử dụng lao động.",
+   "topic": 26
+  },
+  {
+   "word": "Legal Hold",
+   "ipa": "/ˈligəl hoʊld/",
+   "meaning": "Giữ lại tài liệu pháp lý",
+   "note": "Quy định bảo tồn dữ liệu phục vụ điều tra hoặc tố tụng.",
+   "topic": 26
+  },
+  {
+   "word": "Building Code",
+   "ipa": "/ˈbɪldɪŋ koʊd/",
+   "meaning": "Quy chuẩn xây dựng",
+   "note": "Các tiêu chuẩn pháp lý liên quan đến thiết kế và thi công công trình.",
+   "topic": 26
+  },
+  {
+   "word": "Due Diligence",
+   "ipa": "/du ˈdɪlɪʤəns/",
+   "meaning": "Thẩm định pháp lý",
+   "note": "Quá trình xem xét pháp lý trước khi thực hiện hợp đồng hoặc giao dịch.",
+   "topic": 26
+  },
+  {
+   "word": "Internal Audit",
+   "ipa": "/ˌɪnˈtərnəl ˈɔdɪt/",
+   "meaning": "Kiểm toán nội bộ",
+   "note": "Hoạt động kiểm tra định kỳ để đảm bảo tuân thủ và hiệu quả kiểm soát nội bộ.",
+   "topic": 26
+  },
+  {
+   "word": "Ethics Hotline",
+   "ipa": "/ˈɛθɪks ˈhɑˌtlaɪn/",
+   "meaning": "Đường dây phản ánh / báo cáo vi phạm đạo đức",
+   "note": "Kênh phản ánh ẩn danh các hành vi sai trái trong tổ chức.",
+   "topic": 26
+  },
+  {
+   "word": "Fire Warden",
+   "ipa": "/faɪər ˈwɔrdən/",
+   "meaning": "Nhân viên phụ trách PCCC và sơ tán",
+   "note": "Người được đào tạo để điều phối sơ tán trong trường hợp hỏa hoạn.",
+   "topic": 23
+  },
+  {
+   "word": "Risk Register",
+   "ipa": "/rɪsk ˈrɛʤɪstər/",
+   "meaning": "Sổ đăng ký rủi ro",
+   "note": "Tài liệu liệt kê và theo dõi các rủi ro tiềm ẩn và biện pháp xử lý.",
+   "topic": 23
+  },
+  {
+   "word": "Evacuation Plan",
+   "ipa": "/ɪˌvækjəˈweɪʃən plæn/",
+   "meaning": "Kế hoạch sơ tán",
+   "note": "Phương án hướng dẫn thoát hiểm an toàn trong tình huống khẩn cấp.",
+   "topic": 23
+  },
+  {
+   "word": "Redundancy Plan",
+   "ipa": "/rɪˈdəndənsi plæn/",
+   "meaning": "Kế hoạch dự phòng",
+   "note": "Giải pháp thay thế sẵn sàng trong trường hợp hệ thống chính gặp sự cố.",
+   "topic": 23
+  },
+  {
+   "word": "Critical Systems",
+   "ipa": "/ˈkrɪtɪkəl ˈsɪstəmz/",
+   "meaning": "Hệ thống thiết yếu",
+   "note": "Các hệ thống không thể gián đoạn nhằm duy trì hoạt động chính.",
+   "topic": 23
+  },
+  {
+   "word": "Backup Generator",
+   "ipa": "/ˈbæˌkəp ˈʤɛnərˌeɪtər/",
+   "meaning": "Máy phát điện dự phòng",
+   "note": "Thiết bị cung cấp điện khi xảy ra mất điện đột xuất.",
+   "topic": 23
+  }
+ ]
+}

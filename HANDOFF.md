@@ -1,3 +1,6 @@
+> **Outdated since 23/12/2026.** The site was rebuilt on `feat/signage-redesign`. The 3D hero, dual theme,
+> "53 topics" and "SM-2" below no longer apply. Use `DESIGN.md` and `README.md` until the next handoff.
+
 # HANDOFF DOCUMENT — FM DICTIONARY LANDING
 
 **Date:** 2026-11-02T08:55:00+07:00  

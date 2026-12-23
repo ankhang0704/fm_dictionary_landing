@@ -1,94 +1,57 @@
----
-name: Framer-Engineering-Dual-Theme
-version: 1.1.0
-description: A disciplined, high-craft engineering and terminology design system for FM Dictionary. Features a seamless dual-theme architecture: a cinematic Dark Canvas mode optimized for low-light field environments and basements, and an ultra-clean, high-contrast Light Mode modeled after modern engineering consoles. Display typography utilizes tight letter-tracking, paired with single functional technical blue (#0099ff) and hairline boundaries.
----
+# Design system
 
-# FM Dictionary Design System (`DESIGN.md`)
+FM Dictionary's site borrows from the signs inside a building: flat blue plates, white lettering and
+the directory board in the lobby. This file overrides any general design skill.
 
-This specification defines the visual language, color tokens, layout hierarchy, and component rules for **FM Dictionary**, supporting both **Dark Mode** (default) and **Light Mode**.
+## Colour
 
----
+One hue. Values live in `src/app/globals.css` as RGB channels and are exposed in `tailwind.config.ts`.
 
-## 1. Visual Theme & Dual-Mode Philosophy
+| Token | Hex | Use |
+| --- | --- | --- |
+| `sign` | `#0B4FD6` | Plates, main buttons, links, focus ring |
+| `night` | `#07215C` | Directory board, footer, phone frame |
+| `ink` | `#0A1F4D` | Text |
+| `quiet` | `#475A87` | Secondary text on white |
+| `line` | `#BED0F3` | Rules between items |
+| `tint` | `#E8F0FF` | Quiet panels |
+| `sky` | `#C8DDFF` | Secondary text on `sign` and `night` |
 
-* **Aesthetic Core:** Engineering-grade, distraction-free, high-legibility interface built for facility managers and MEP engineers.
-* **Dual-Mode Ergonomics:**
-  * **Dark Mode (Night & Field Operations):** Pure charcoal and near-black surfaces (`#090909`), deep voids, and luminous cyan/blue wireframes. Minimizes eye fatigue inside low-light plant rooms, generator vaults, and night-shift operations.
-  * **Light Mode (Daylight & Office Reference):** Ice-gray background (`#f7f8f9`) with pure white elevated cards (`#ffffff`), crisp slate typography (`#0f172a`), and clean hairline dividers. Maximizes legibility when reading blueprints, schematics, and standards in bright daylight environments.
-* **Layout Rhythm:** Treats the viewport like an interactive technical console—crisp card boundaries, generous breathing room, and structured information density without unnecessary decoration.
+Do not add a second accent colour, gradients or glows. The open mobile menu has the only shadow. The app's own screenshots bring in
+other colours, and that is enough. There is one light theme.
 
----
+## Type
 
-## 2. Color Palette & Semantic Tokens
+- **Overpass** for everything. It descends from highway signage and covers Vietnamese.
+- **Noto Sans** (`font-ipa`) only for phonetic transcriptions.
+- Scale: `display` for a page title on a plate, `title` for other page titles, `section` for section
+  headings, `lead` for an opening paragraph, then the normal body size.
+- Sentence case. Body text stays within `max-w-prose` (42rem).
 
-Both themes map to unified semantic CSS variable tokens:
+## Building blocks
 
-| Token Name | Dark Mode Hex | Light Mode Hex | Semantic Role / Context |
-| :--- | :--- | :--- | :--- |
-| `canvas` | `#090909` | `#f7f8f9` | Default full-viewport page background |
-| `canvas-deep` | `#000000` | `#eceff2` | Deep section breaks, high-contrast container backdrops |
-| `surface-1` | `#141414` | `#ffffff` | Primary cards, content panels, mockup containers |
-| `surface-2` | `#1c1c1c` | `#f1f3f6` | Elevated cards, active pills, interactive buttons |
-| `hairline` | `#262626` | `#e2e6eb` | Structural borders, card outlines, table dividers |
-| `hairline-soft` | `#1a1a1a` | `#edf0f4` | Subdued separation lines inside components |
-| `ink` | `#ffffff` | `#0f172a` | Display headings, primary copy, high-contrast text |
-| `ink-muted` | `#999999` | `#64748b` | Secondary descriptions, metadata, inactive labels |
-| `accent-blue` | `#0099ff` | `#0080e6` | Interactive focus, technical hyperlinks, active indicators |
-| `semantic-success` | `#22c55e` | `#16a34a` | Positive status markers, verified badges, offline indicators |
+- `Logo`: a small "FM" room sign followed by "Dictionary". The app icon is only the browser tab icon.
+- Home hero: a full-width blue band with square corners.
+- `.plate`: flat rounded panel in blue, with no outline or inner line. At most one blue one on a page, besides
+  the home hero.
+- Directory board (`TopicDirectory`): topic on the left, number on the right. The number is always real.
+- Review schedule (`ReviewSchedule`): bar widths grow with the number of days.
+- `Shot`: a real device screenshot in a plain frame. Never use mock-ups or sample group data.
+- `Questions`: native `<details>`, so answers work without JavaScript.
 
-### Atmosphere Gradients & Spotlight Panels
-* **Dark Mode Spotlights:** Luminous radial glows (cyan/blue `#0099ff33`, violet `#6a4cf522`, amber `#ff7a3d22`) to highlight active interactive cards.
-* **Light Mode Spotlights:** Subtle, soft diffuse ambient glows (soft blue `#0080e615`, subtle slate `#64748b10`) with enhanced card border definition.
+## Rules
 
----
+- Left-align content.
+- Skip small labels above headings, all-caps text, middle-dot lists, decorative numbering and arrows
+  after link text.
+- Motion only answers an action. Respect `prefers-reduced-motion`.
+- Keep text contrast at 4.5:1 or better, targets at least 24 px, and focus visible.
+- Check 360, 768 and 1440 px in both languages.
 
-## 3. Typography Rules & Hierarchy
+## Copy
 
-* **Primary Typeface:** `Inter`, `-apple-system`, `BlinkMacSystemFont`, `Segoe UI`, `sans-serif`
-* **Letter-Spacing Principle:** Display titles feature aggressive negative tracking (`-0.03em` to `-0.05em`) for a confident, poster-like impact. Body copy maintains natural spacing for effortless reading.
-
-| Tier | Font Size | Weight | Line Height | Letter Spacing | Usage Notes |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **Display XXL** | 72px – 110px | 600 (Semibold) | 0.85 – 0.95 | `-0.05em` | Hero main statements |
-| **Display XL** | 56px – 85px | 600 (Semibold) | 0.95 – 1.0 | `-0.04em` | Key section headliners |
-| **Display LG** | 40px – 62px | 600 (Semibold) | 1.0 – 1.1 | `-0.03em` | Feature & topic titles |
-| **Display MD** | 24px – 32px | 500 (Medium) | 1.15 | `-0.02em` | Card groups, section headers |
-| **Headline** | 18px – 20px | 500 (Medium) | 1.25 | `-0.01em` | Term titles, interactive prompts |
-| **Body LG** | 16px – 18px | 400 (Regular) | 1.5 | normal | Lead paragraphs & hero intros |
-| **Body** | 14px – 15px | 400 (Regular) | 1.5 | normal | Default descriptions (`ink-muted`) |
-| **Caption / Code** | 11px – 13px | 500 (Medium) | 1.4 | `+0.01em` | Badges, standards (ASHRAE/ISO), metadata |
-
----
-
-## 4. Component Styling & Interactive States
-
-### Buttons & CTAs
-* **Primary CTA Pill:**
-  * **Dark Mode:** High-contrast solid white (`#ffffff`) background with pure black (`#000000`) text.
-  * **Light Mode:** High-contrast solid dark slate (`#0f172a`) background with pure white (`#ffffff`) text.
-  * Shape: Pill (`rounded-full`), tactile scale hover (`hover:opacity-90 active:scale-95`).
-* **Secondary Action Button:**
-  * Background `surface-2` with thin `hairline` border, text `ink`.
-  * Subtle hover state (`hover:bg-surface-1 transition-colors`).
-* **Theme & Language Switchers:**
-  * Compact pill-shaped toggles on the Navbar (`border border-hairline bg-surface-1`).
-
-### Cards & Modular Containers
-* **Surface Containers:** Built on `surface-1` with a 1px `hairline` border and `rounded-2xl` corners.
-* **Spotlight Card (`SpotlightCard.tsx`):** Tracks cursor coordinates to project an ambient radial illumination layer, functioning harmoniously in both dark and light modes.
-* **Technical Spec Badges:** Compact pills with `bg-surface-2` and `text-accent-blue` for standards such as ASHRAE 90.1, NFPA 90A, and ISO 16484.
-
----
-
-## 5. Layout Principles & Guardrails
-
-* **Do:**
-  * Maintain strict contrast ratios (WCAG AA/AAA) across both Dark and Light modes.
-  * Keep visual elements honest, grounded, and focused on actual MEP and facility management needs.
-  * Use the functional accent blue (`#0099ff` / `#0080e6`) strictly for interactive links, active states, and technical tags.
-  * Ensure 100% responsive behavior from 360px mobile displays up to 4K desktop screens.
-* **Don't:**
-  * Do not use pure white (`#ffffff`) for page canvas in Light Mode; use `#f7f8f9` to avoid harsh glare.
-  * Do not introduce exaggerated corporate marketing claims or fictitious testimonials.
-  * Avoid low-contrast gray text on dark or light backgrounds; always preserve crisp legibility.
+- Vietnamese first. Every string has both languages through `<T vi en />` or `t(vi, en)`.
+- State only what the app's source code or store listing supports. Update numbers in `src/lib/site.ts`
+  and `src/data/terms.json` when the app changes.
+- The app is not "100% offline", its audio is not recorded in a studio, its A1 to C2 levels are not
+  CEFR results, and its reviews do not use SM-2.

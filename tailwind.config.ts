@@ -1,50 +1,33 @@
 import type { Config } from "tailwindcss";
 
 const config: Config = {
-  content: [
-    "./src/pages/**/*.{js,ts,jsx,tsx,mdx}",
-    "./src/components/**/*.{js,ts,jsx,tsx,mdx}",
-    "./src/app/**/*.{js,ts,jsx,tsx,mdx}",
-  ],
-  darkMode: "class",
+  content: ["./src/components/**/*.{ts,tsx}", "./src/app/**/*.{ts,tsx}"],
   theme: {
+    colors: {
+      transparent: "transparent",
+      current: "currentColor",
+      white: "#ffffff",
+      sign: "rgb(var(--sign) / <alpha-value>)",
+      night: "rgb(var(--night) / <alpha-value>)",
+      ink: "rgb(var(--ink) / <alpha-value>)",
+      quiet: "rgb(var(--quiet) / <alpha-value>)",
+      line: "rgb(var(--line) / <alpha-value>)",
+      tint: "rgb(var(--tint) / <alpha-value>)",
+      sky: "rgb(var(--sky) / <alpha-value>)",
+    },
+    fontFamily: {
+      sans: ["var(--font-overpass)", "system-ui", "sans-serif"],
+      ipa: ["var(--font-ipa)", "Segoe UI", "sans-serif"],
+    },
     extend: {
-      colors: {
-        canvas: "rgb(var(--canvas) / <alpha-value>)",
-        "canvas-deep": "rgb(var(--canvas-deep) / <alpha-value>)",
-        "surface-1": "rgb(var(--surface-1) / <alpha-value>)",
-        "surface-2": "rgb(var(--surface-2) / <alpha-value>)",
-        hairline: "rgb(var(--hairline) / <alpha-value>)",
-        "hairline-soft": "rgb(var(--hairline-soft) / <alpha-value>)",
-        ink: "rgb(var(--ink) / <alpha-value>)",
-        "ink-muted": "rgb(var(--ink-muted) / <alpha-value>)",
-        "accent-blue": "rgb(var(--accent-blue) / <alpha-value>)",
-        "semantic-success": "rgb(var(--semantic-success) / <alpha-value>)",
-        spotlight: {
-          blue: "#0099ff",
-          cyan: "#38bdf8",
-          deep: "#0284c7",
-          glow: "rgba(0, 153, 255, 0.15)",
-        },
+      fontSize: {
+        display: ["clamp(2.375rem, 1.4rem + 3.6vw, 4.25rem)", { lineHeight: "1.08", letterSpacing: "-0.025em" }],
+        title: ["clamp(2.25rem, 1.5rem + 2.8vw, 3.75rem)", { lineHeight: "1.1", letterSpacing: "-0.02em" }],
+        section: ["clamp(1.75rem, 1.3rem + 1.7vw, 2.75rem)", { lineHeight: "1.15", letterSpacing: "-0.015em" }],
+        lead: ["clamp(1.125rem, 1.05rem + 0.35vw, 1.3125rem)", { lineHeight: "1.55" }],
       },
-      fontFamily: {
-        sans: [
-          "Inter",
-          "-apple-system",
-          "BlinkMacSystemFont",
-          "Segoe UI",
-          "Roboto",
-          "sans-serif",
-        ],
-      },
-      letterSpacing: {
-        tighter: "-0.05em",
-        tightest: "-0.07em",
-      },
-      animation: {
-        "pulse-slow": "pulse 6s cubic-bezier(0.4, 0, 0.6, 1) infinite",
-        "spin-slow": "spin 20s linear infinite",
-      },
+      maxWidth: { page: "76rem", prose: "42rem" },
+      borderRadius: { plate: "10px", panel: "18px" },
     },
   },
   plugins: [],

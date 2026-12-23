@@ -1,60 +1,42 @@
-# FM Dictionary — Official Landing Page
+# FM Dictionary website
 
-> Modern, motion-forward landing page and product showcase for **FM Dictionary** (Facility Management English Terminology App).  
-> Built with **Next.js 15 (App Router)**, **React 19**, **TypeScript**, **Tailwind CSS**, and **Three.js**, following the **Framer Dark Futuristic** design language.
+The public site for FM Dictionary, an English–Vietnamese facility management dictionary for iOS and
+Android. Live at https://fm-dictionary.pages.dev.
 
----
+Next.js 15 (static export), React 19, TypeScript and Tailwind CSS. The site has no server code.
 
-## 🌟 Key Features
-
-* **Cinematic Dark Artboard**: Dark canvas (`#090909`), hairline borders (`#262626`), and radiant atmospheric spotlights (Magenta, Violet, Orange).
-* **Interactive 3D Hero**: Faceted 3D architectural prism and floating data constellation powered by Three.js with real-time cursor parallax.
-* **Full Checklist Compliance**:
-  * **Landing Page**: Headline, 3D Hero, White Pill CTAs, Social Proof, Bento Feature Grid, FAQ Accordion, and Bottom Conversion Hub.
-  * **Features Deep Dive (`/features`)**: Intelligent Dictionary, SRS Spaced Repetition, Scenario Quizzes, and AI Voice Pronunciation Scorer.
-  * **About Us (`/about`)**: Origin story, mission, developer profile, and product milestones.
-  * **FAQ (`/faq`)**: Categorized Q&A with real-time keyword search and tiered contact channels.
-  * **Contact Us (`/contact`)**: Interactive contact form with category segmentation.
-  * **Legal (`/privacy`, `/terms`)**: Local-first privacy disclosures and terms of service.
-  * **404 Not Found (`/not-found`)**: Atmospheric branded error screen with recovery navigation.
-* **Bilingual Support**: Instant toggle between Tiếng Việt and English.
-* **AI Agent Guidance**: Project guidance for coding agents in `AGENTS.md` and `DESIGN.md`.
-
----
-
-## 🚀 Getting Started
-
-### Prerequisites
-- Node.js 18+ (tested with Node.js 22)
-- npm 9+
-
-### Installation & Run
+## Run it
 
 ```bash
-# 1. Install dependencies
 npm install
-
-# 2. Run local development server
 npm run dev
 ```
 
-Visit [http://localhost:3000](http://localhost:3000) in your browser.
+Open http://localhost:3000.
 
-### Verification & Production Build
+## Check it
 
 ```bash
-# Type checking
+npm run lint
 npx tsc --noEmit
-
-# Production build
 npm run build
-
-# Start production server
-npm run start
 ```
 
----
+The build writes the static site to `out/`. Cloudflare Pages publishes `main` automatically.
 
-## 📐 Design System
+## Where things are
 
-Detailed design specifications, color tokens, and typography scales are documented in [DESIGN.md](./DESIGN.md) (inspired by Framer from `VoltAgent/awesome-design-md`).
+| Path | Contents |
+| --- | --- |
+| `src/app/` | One folder per page |
+| `src/components/` | Shared interface parts |
+| `src/lib/site.ts` | App version, store links, support email, page metadata |
+| `src/data/terms.json` | Topic counts and 195 sample terms from the app |
+| `DESIGN.md` | Colours, type, components and copy rules |
+
+## When the app is updated
+
+1. Set `APP_VERSION` in `src/lib/site.ts`.
+2. If the vocabulary changed, update the total, topic counts and samples in `src/data/terms.json`, and
+   search the pages for `1.847` and `1,847`.
+3. Check the privacy page against any change to sign-in, sync or audio handling.

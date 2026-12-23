@@ -1,139 +1,135 @@
-"use client";
+import { PageTitle } from "@/components/PageTitle";
+import { T } from "@/components/T";
+import { SUPPORT_EMAIL, pageMetadata } from "@/lib/site";
 
-import React from "react";
-import { useLanguage } from "@/context/LanguageContext";
-import { Scale, CheckCircle2, AlertTriangle, ShieldCheck, Mail, Clock, FileCheck } from "lucide-react";
-import { RevealOnScroll } from "@/components/RevealOnScroll";
+export const metadata = pageMetadata(
+  "/terms",
+  "Điều khoản sử dụng ứng dụng FM Dictionary: phạm vi, tài khoản, quyền nội dung và giới hạn trách nhiệm.",
+);
+
+const mail = (
+  <a href={`mailto:${SUPPORT_EMAIL}`} className="link inline-block max-w-full [overflow-wrap:anywhere]">
+    {SUPPORT_EMAIL}
+  </a>
+);
+
+function Vietnamese() {
+  return (
+    <>
+      <p>Khi cài đặt hoặc sử dụng FM Dictionary, bạn đồng ý với các điều khoản dưới đây.</p>
+
+      <h2>Phạm vi dịch vụ</h2>
+      <p>
+        FM Dictionary là ứng dụng tra cứu và học từ vựng ngành quản lý cơ sở vật chất. Nội dung, bài kiểm tra và tính năng
+        được cung cấp theo nguyên trạng và theo khả năng sẵn có, phục vụ việc tự học và tham khảo cá nhân.
+      </p>
+
+      <p>App miễn phí, không có quảng cáo và không bán gói trả phí.</p>
+
+      <h2>Tài khoản</h2>
+      <ul>
+        <li>Bạn có thể tạo tài khoản bằng email và mật khẩu, Google hoặc Apple để đồng bộ tiến độ giữa các máy.</li>
+        <li>Bạn chịu trách nhiệm giữ kín thông tin đăng nhập và các hoạt động dưới tài khoản của mình.</li>
+        <li>
+          Chúng tôi có quyền tạm ngưng hoặc hủy tài khoản vi phạm điều khoản hoặc gây ảnh hưởng xấu tới hoạt động của app.
+        </li>
+      </ul>
+
+      <h2>Quyền nội dung</h2>
+      <ul>
+        <li>Nội dung từ điển thuộc sở hữu của Thuy Ta. Ứng dụng do An Khang Studio phát triển.</li>
+        <li>Bạn được sử dụng app cho việc học cá nhân, không vì mục đích thương mại. Quyền này có giới hạn và không được chuyển nhượng.</li>
+        <li>
+          Không sao chép, trích xuất dữ liệu tự động, dịch ngược mã nguồn, phân phối lại, sửa đổi hoặc bán lại bất kỳ phần
+          nào của app hay dữ liệu của app khi chưa có đồng ý bằng văn bản.
+        </li>
+      </ul>
+
+      <h2>Giới hạn trách nhiệm</h2>
+      <p>
+        Chúng tôi cố gắng giữ nội dung chính xác nhưng không bảo đảm nội dung đầy đủ hoặc phù hợp cho mọi mục đích. Với công
+        việc liên quan đến an toàn, hãy đối chiếu tài liệu kỹ thuật và quy định hiện hành.
+      </p>
+      <p>Chúng tôi không chịu trách nhiệm về tổn thất trực tiếp, gián tiếp hoặc ngẫu nhiên phát sinh từ việc sử dụng hoặc không thể sử dụng app.</p>
+
+      <h2>Dịch vụ của bên thứ ba</h2>
+      <p>
+        App dùng Firebase của Google, đăng nhập Google và Apple, cùng các dịch vụ nhận dạng giọng nói bên ngoài. Các dịch vụ
+        này có điều khoản riêng.
+      </p>
+
+      <h2>Thay đổi điều khoản</h2>
+      <p>Chúng tôi có thể sửa các điều khoản này. Bản mới được cập nhật trong app và có hiệu lực khi đăng tải.</p>
+
+      <h2>Liên hệ</h2>
+      <p>Câu hỏi về điều khoản, xin gửi tới {mail}.</p>
+    </>
+  );
+}
+
+function English() {
+  return (
+    <>
+      <p>By installing or using FM Dictionary, you agree to the terms below.</p>
+
+      <h2>What the app provides</h2>
+      <p>
+        FM Dictionary is a reference and vocabulary app for facility management. Its content, tests and features are provided
+        as is and as available, for personal study and reference.
+      </p>
+
+      <p>The app is free, with no ads and no paid plans.</p>
+
+      <h2>Accounts</h2>
+      <ul>
+        <li>You may create an account with email and password, Google or Apple to sync progress between devices.</li>
+        <li>You are responsible for keeping your login details private and for activity under your account.</li>
+        <li>We may suspend or close accounts that break these terms or disrupt the service.</li>
+      </ul>
+
+      <h2>Rights to the content</h2>
+      <ul>
+        <li>The dictionary content belongs to Thuy Ta. The app is developed by An Khang Studio.</li>
+        <li>You may use the app for personal, non-commercial study. This licence is limited and cannot be transferred.</li>
+        <li>
+          Do not copy, scrape, reverse-engineer, redistribute, modify or resell any part of the app or its data without
+          written consent.
+        </li>
+      </ul>
+
+      <h2>Limits of our liability</h2>
+      <p>
+        We work to keep the content accurate but do not guarantee that it is complete or fits every purpose. For
+        safety-related work, check the technical documents and regulations that apply.
+      </p>
+      <p>We are not liable for direct, indirect or incidental loss arising from using, or being unable to use, the app.</p>
+
+      <h2>Third-party services</h2>
+      <p>
+        The app uses Google’s Firebase, Google and Apple sign-in, and outside speech recognition services. Each has its own
+        terms.
+      </p>
+
+      <h2>Changes to these terms</h2>
+      <p>We may change these terms. New versions are published in the app and take effect when posted.</p>
+
+      <h2>Contact</h2>
+      <p>For questions about these terms, write to {mail}.</p>
+    </>
+  );
+}
 
 export default function TermsPage() {
-  const { t } = useLanguage();
-
   return (
-    <div className="pt-12 pb-24 text-ink">
-      <div className="px-6 max-w-4xl mx-auto">
-        {/* Header */}
-        <div className="mb-12">
-          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-hairline bg-surface-1 text-xs text-ink-muted mb-4">
-            <Scale className="w-3.5 h-3.5 text-accent-blue" />
-            <span>{t("Điều khoản Dịch vụ & Trách nhiệm", "Terms of Service & Operational Disclaimer")}</span>
-          </div>
-          <h1 className="text-3xl md:text-5xl font-semibold tracking-tight text-ink mb-4">
-            {t("Điều khoản Sử dụng", "Terms of Service")}
-          </h1>
-          <div className="flex flex-wrap items-center gap-4 text-xs text-ink-muted">
-            <span className="flex items-center gap-1.5">
-              <Clock className="w-3.5 h-3.5" />
-              {t("Cập nhật lần cuối: 21 tháng 10, 2026", "Last updated: October 21, 2026")}
-            </span>
-            <span>•</span>
-            <span>{t("Phi lợi nhuận • Miễn phí 100% cho cộng đồng", "Non-Profit • 100% Free Community Project")}</span>
-          </div>
+    <>
+      <PageTitle title={<T vi="Điều khoản sử dụng" en="Terms of use" />}>
+        <T vi="Áp dụng cho ứng dụng FM Dictionary. Cập nhật 23/12/2026." en="Applies to the FM Dictionary app. Updated 23 December 2026." />
+      </PageTitle>
+      <article className="page pb-24">
+        <div className="article max-w-prose [&>h2:first-child]:mt-0">
+          <T vi={<Vietnamese />} en={<English />} />
         </div>
-
-        {/* Plain Language Summary */}
-        <RevealOnScroll>
-          <div className="p-6 md:p-8 rounded-3xl bg-surface-1 border border-hairline mb-12">
-            <div className="flex items-center gap-2 text-xs text-accent-blue mb-2 font-medium">
-              <FileCheck className="w-4 h-4" />
-              <span>{t("Tóm tắt Điều khoản ngắn gọn", "Key Highlights Summary")}</span>
-            </div>
-            <h2 className="text-lg font-semibold text-ink mb-3">
-              {t(
-                "Ứng dụng phục vụ mục đích học tập và tra cứu tham khảo kỹ thuật phi lợi nhuận.",
-                "FM Dictionary is provided for educational study and engineering reference purposes."
-              )}
-            </h2>
-            <p className="text-xs md:text-sm text-ink-muted leading-relaxed">
-              {t(
-                "FM Dictionary là công cụ hỗ trợ nâng cao trình độ tiếng Anh chuyên ngành. Mặc dù mọi thuật ngữ đều được đối chiếu kỹ lưỡng với ASHRAE, NFPA và ISO, bạn luôn phải tuân thủ bản vẽ thiết kế đã được phê duyệt và quy chuẩn an toàn lao động thực tế tại công trường toà nhà của mình.",
-                "FM Dictionary is designed to build technical fluency. While cross-referenced with standards like ASHRAE, NFPA, and ISO, site engineers must always adhere to approved shop drawings, local building codes, and safety protocols for physical operations."
-              )}
-            </p>
-          </div>
-        </RevealOnScroll>
-
-        {/* Detailed Terms */}
-        <div className="space-y-10 text-sm md:text-base text-ink-muted leading-relaxed">
-          {/* Section 1 */}
-          <section className="space-y-3">
-            <h3 className="text-xl font-semibold text-ink flex items-center gap-2">
-              <CheckCircle2 className="w-5 h-5 text-accent-blue" />
-              <span>1. {t("Quyền & Trách nhiệm của Người dùng", "User Responsibilities & Acceptable Use")}</span>
-            </h3>
-            <p>
-              {t(
-                "Bạn được toàn quyền sử dụng ứng dụng FM Dictionary cho mục đích cá nhân, học tập, nghiên cứu và công việc chuyên môn hoàn toàn miễn phí. Khi sử dụng ứng dụng, bạn đồng ý:",
-                "You are granted full, royalty-free rights to use FM Dictionary for personal study, research, and professional engineering practice. You agree to:"
-              )}
-            </p>
-            <ul className="list-disc list-inside space-y-1.5 pl-2 text-xs md:text-sm">
-              <li>{t("Không sử dụng ứng dụng để phân phối mã độc, quấy rối hoặc tấn công hệ thống dịch vụ đồng bộ đám mây.", "Not distribute malware, compromise cloud sync endpoints, or attempt unauthorized reverse engineering of backend infrastructure.")}</li>
-              <li>{t("Đóng góp bản dịch và nội dung thuật ngữ một cách trung thực, chính xác và có căn cứ khoa học.", "Contribute lexicon suggestions truthfully, citing recognized engineering standards wherever possible.")}</li>
-            </ul>
-          </section>
-
-          {/* Section 2 */}
-          <section className="space-y-3">
-            <h3 className="text-xl font-semibold text-ink flex items-center gap-2">
-              <AlertTriangle className="w-5 h-5 text-amber-400" />
-              <span>2. {t("Giới hạn Trách nhiệm Kỹ thuật Thực địa", "Limitation of Engineering Liability")}</span>
-            </h3>
-            <p>
-              {t(
-                "Các thông tin, định nghĩa, thông số nhiệt động, áp suất và ký hiệu kỹ thuật trong ứng dụng được biên soạn từ các nguồn chuẩn quốc tế uy tín. Tuy nhiên:",
-                "Definitions, thermodynamic references, pressure units, and schematic symbols in this application are compiled from established global engineering sources. However:"
-              )}
-            </p>
-            <div className="p-4 rounded-2xl bg-canvas border border-hairline text-xs md:text-sm space-y-2">
-              <p>
-                {t(
-                  "ỨNG DỤNG ĐƯỢC CUNG CẤP DƯỚI DẠNG 'NGUYÊN BẢN' (AS IS). BAN DỰ ÁN KHÔNG CHỊU TRÁCH NHIỆM PHÁP LÝ CHO BẤT KỲ THIỆT HẠI TRỰC TIẾP HOẶC GIÁN TIẾP NÀO VỀ TRANG THIẾT BỊ, THẤT THOÁT NĂNG LƯỢNG HOẶC TAI NẠN LAO ĐỘNG PHÁT SINH TỪ VIỆC ÁP DỤNG SAI THUẬT NGỮ HOẶC QUY TRÌNH KỸ THUẬT NGOÀI CÔNG TRƯỜNG.",
-                  "THE APPLICATION IS PROVIDED 'AS IS' WITHOUT WARRANTY OF ANY KIND. AUTHORS SHALL NOT BE HELD LIABLE FOR DIRECT OR INDIRECT EQUIPMENT DAMAGE, ENERGY INEFFICIENCIES, OR SITE INCIDENTS RESULTING FROM PHYSICAL IMPLEMENTATION OF TECHNICAL REFERENCES."
-                )}
-              </p>
-              <p className="text-ink-muted">
-                {t(
-                  "Kỹ sư vận hành bắt buộc phải tham khảo tài liệu kỹ thuật O&M chính hãng của nhà sản xuất (OEM) và chỉ dẫn của Tư vấn Giám sát có thẩm quyền.",
-                  "Licensed operational personnel must always defer to authorized OEM operations manuals, local fire codes, and resident supervisory engineer approvals."
-                )}
-              </p>
-            </div>
-          </section>
-
-          {/* Section 3 */}
-          <section className="space-y-3">
-            <h3 className="text-xl font-semibold text-ink flex items-center gap-2">
-              <ShieldCheck className="w-5 h-5 text-semantic-success" />
-              <span>3. {t("Bản quyền & Quyền sở hữu trí tuệ", "Intellectual Property & Licensing")}</span>
-            </h3>
-            <p>
-              {t(
-                "FM Dictionary là dự án cộng đồng phi lợi nhuận được sáng lập và sở hữu bởi chị Thúy Tạ (Project Owner) cùng kỹ sư phát triển phần mềm Nguyễn An Khang. Toàn bộ cơ sở dữ liệu thuật ngữ, hình ảnh minh họa, thiết kế và phần mềm thuộc quyền sở hữu của ban dự án. Ứng dụng được cung cấp miễn phí 100% cho cộng đồng kỹ sư học tập và làm việc, không phải là dự án mã nguồn mở, và nghiêm cấm hành vi sao chép nhằm mục đích thương mại hóa lại dưới mọi hình thức.",
-                "FM Dictionary is a 100% free non-profit community project founded and owned by Thuy Ta (Project Owner) with technical development by Nguyen An Khang. All terminology data, graphics, UI design, and software applications are proprietary to the project authors. The platform is provided free of charge for individual study and professional practice. It is not an open-source project, and commercial resale or unauthorized redistribution is strictly prohibited."
-              )}
-            </p>
-          </section>
-
-          {/* Section 4 */}
-          <section className="p-6 rounded-2xl bg-canvas border border-hairline flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
-            <div>
-              <div className="text-sm font-semibold text-ink">
-                {t("Cần trao đổi thêm về điều khoản?", "Questions regarding our terms?")}
-              </div>
-              <div className="text-xs text-ink-muted">
-                {t("Gửi thư trực tiếp tới hòm thư ban quản trị dự án.", "Reach out to the project team directly.")}
-              </div>
-            </div>
-            <a
-              href="mailto:ankhang.nguyen0704@gmail.com"
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-surface-1 border border-hairline text-ink font-semibold text-xs hover:bg-surface-2 transition-colors shrink-0"
-            >
-              <Mail className="w-3.5 h-3.5 text-accent-blue" />
-              <span>ankhang.nguyen0704@gmail.com</span>
-            </a>
-          </section>
-        </div>
-      </div>
-    </div>
+      </article>
+    </>
   );
 }

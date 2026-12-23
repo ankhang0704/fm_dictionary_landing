@@ -1,132 +1,69 @@
 import type { Metadata, Viewport } from "next";
+import { Noto_Sans, Overpass } from "next/font/google";
 import "./globals.css";
-import { ThemeProvider } from "@/context/ThemeContext";
-import { LanguageProvider } from "@/context/LanguageContext";
-import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
+import { Header } from "@/components/Header";
+import { LanguageProvider } from "@/context/LanguageContext";
+import { APP_STORE_URL, SITE_URL, pageMetadata } from "@/lib/site";
+
+const overpass = Overpass({
+  subsets: ["latin", "latin-ext", "vietnamese"],
+  variable: "--font-overpass",
+  display: "swap",
+});
+
+/* Overpass has no phonetic symbols, so transcriptions use Noto Sans. */
+const ipa = Noto_Sans({
+  subsets: ["latin", "latin-ext"],
+  weight: "400",
+  variable: "--font-ipa",
+  display: "swap",
+  preload: false,
+});
 
 export const viewport: Viewport = {
-  themeColor: [
-    { media: "(prefers-color-scheme: dark)", color: "#090909" },
-    { media: "(prefers-color-scheme: light)", color: "#f7f8f9" },
-  ],
+  themeColor: "#ffffff",
   width: "device-width",
   initialScale: 1,
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://fm-dictionary.dev"),
-  title: "FM Dictionary: Specialized Facility Management English Platform",
-  description:
-    "FM Dictionary 1.1.3: learn Facility Management English with spaced reviews, MEP scenarios, dual UK/US pronunciation, and 74 achievement badges.",
-  keywords: [
-    "Facility Management",
-    "FM Dictionary",
-    "MEP Engineering",
-    "HVAC English",
-    "Building Operations",
-    "Smart Building Vocabulary",
-    "BMS Automation",
-  ],
-  authors: [
-    { name: "Thuy Ta", url: "https://fm-dictionary.dev/about" },
-    { name: "Nguyen An Khang", url: "mailto:ankhang.nguyen0704@gmail.com" },
-  ],
-  creator: "Thuy Ta & Nguyen An Khang",
-  publisher: "FM Dictionary Community Project",
+  metadataBase: new URL(SITE_URL),
+  ...pageMetadata(
+    "/",
+    "Tra 1.847 thuật ngữ quản lý tòa nhà bằng tiếng Anh hoặc tiếng Việt, học bằng thẻ ghi nhớ và luyện phát âm. Có trên iPhone và Android.",
+  ),
   icons: {
-    icon: "/icons/app_icon.png",
-    apple: "/icons/app_icon.png",
-  },
-  openGraph: {
-    title: "FM Dictionary: Facility Management English Platform",
-    description:
-      "1,800+ specialized terms, 53 technical topics, SRS flashcards, and dual UK/US phonetics. 100% free community project.",
-    url: "https://fm-dictionary.dev",
-    siteName: "FM Dictionary",
-    locale: "vi_VN",
-    type: "website",
-    images: [
-      {
-        url: "/images/fm-dictionary-editorial-cover.webp",
-        width: 1200,
-        height: 630,
-        alt: "FM Dictionary: Facility Management English Platform",
-      },
-    ],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "FM Dictionary: Facility Management English Platform",
-    description:
-      "Master 1,800+ specialized Facility Management English terminology with spaced repetition and dual UK/US phonetics.",
-    images: ["/images/fm-dictionary-editorial-cover.webp"],
+    icon: [{ url: "/icons/icon-32.png", sizes: "32x32" }, { url: "/icons/icon-192.png", sizes: "192x192" }],
+    apple: "/icons/icon-192.png",
   },
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    name: "FM Dictionary",
-    applicationCategory: "EducationalApplication",
-    operatingSystem: "Android, iOS, Web",
-    offers: {
-      "@type": "Offer",
-      price: "0",
-      priceCurrency: "USD",
-    },
-    description:
-      "Specialized Facility Management English Terminology platform with spaced repetition, dual phonetics, and real-world MEP engineering simulations. 100% free community project.",
-    creator: [
-      {
-        "@type": "Person",
-        name: "Thuy Ta",
-        jobTitle: "Project Owner",
-      },
-      {
-        "@type": "Person",
-        name: "Nguyen An Khang",
-        jobTitle: "Software Developer",
-        email: "ankhang.nguyen0704@gmail.com",
-      },
-    ],
-  };
+const structuredData = {
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  name: "FM Dictionary",
+  applicationCategory: "EducationalApplication",
+  operatingSystem: "iOS, Android",
+  url: SITE_URL,
+  installUrl: APP_STORE_URL,
+  inLanguage: ["vi", "en"],
+  offers: { "@type": "Offer", price: "0", priceCurrency: "VND" },
+};
 
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="vi" className="dark scroll-smooth" suppressHydrationWarning>
-      <head>
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `
-              (function() {
-                try {
-                  var saved = localStorage.getItem('fm_theme');
-                  var theme = saved === 'light' ? 'light' : 'dark';
-                  document.documentElement.classList.remove('dark', 'light');
-                  document.documentElement.classList.add(theme);
-                } catch (e) {}
-              })();
-            `,
-          }}
-        />
+    <html lang="vi" className={`${overpass.variable} ${ipa.variable}`}>
+      <body>
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
         />
-      </head>
-      <body className="bg-canvas text-ink antialiased selection:bg-accent-blue selection:text-white transition-colors duration-200">
-        <ThemeProvider>
-          <LanguageProvider>
-            <Navbar />
-            <main className="min-h-[100dvh] pt-20">{children}</main>
-            <Footer />
-          </LanguageProvider>
-        </ThemeProvider>
+        <LanguageProvider>
+          <Header />
+          <main id="main">{children}</main>
+          <Footer />
+        </LanguageProvider>
       </body>
     </html>
   );

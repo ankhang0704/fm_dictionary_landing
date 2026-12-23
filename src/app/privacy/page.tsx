@@ -1,184 +1,183 @@
-"use client";
+import { PageTitle } from "@/components/PageTitle";
+import { T } from "@/components/T";
+import { SUPPORT_EMAIL, pageMetadata } from "@/lib/site";
 
-import React from "react";
-import Link from "next/link";
-import { useLanguage } from "@/context/LanguageContext";
-import { ShieldCheck, Lock, Database, Mic, Cookie, Mail, Clock, FileText } from "lucide-react";
-import { RevealOnScroll } from "@/components/RevealOnScroll";
+export const metadata = pageMetadata(
+  "/privacy",
+  "FM Dictionary lưu gì trên máy, gửi gì lên đám mây, xử lý bản ghi âm ra sao và cách xóa dữ liệu.",
+);
+
+const mail = (
+  <a href={`mailto:${SUPPORT_EMAIL}`} className="link inline-block max-w-full [overflow-wrap:anywhere]">
+    {SUPPORT_EMAIL}
+  </a>
+);
+
+function Vietnamese() {
+  return (
+    <>
+      <p>
+        FM Dictionary do An Khang Studio phát triển, miễn phí và không có quảng cáo. Trang này nói rõ app lưu gì, gửi gì đi đâu
+        và cách bạn xóa dữ liệu.
+      </p>
+
+      <h2>Dữ liệu nằm trên máy của bạn</h2>
+      <p>
+        Bạn dùng app mà không cần tài khoản. Khi đó tiến độ học, từ đã lưu, kết quả kiểm tra, lịch sử tìm kiếm và cài đặt
+        chỉ nằm trên điện thoại. App không tự mã hóa phần dữ liệu này.
+      </p>
+
+      <h2>Dữ liệu gửi lên khi bạn đăng nhập</h2>
+      <p>Bạn đăng nhập bằng email và mật khẩu, Google hoặc Apple. App dùng Firebase của Google để lưu:</p>
+      <ul>
+        <li>Tên và email. Nếu đăng nhập bằng Google hoặc Apple, app có thể lưu thêm liên kết ảnh đại diện.</li>
+        <li>Tiến độ học từ, gồm từ đã lưu, ngày ôn và điểm phát âm. Kết quả bài kiểm tra và mục tiêu mỗi ngày.</li>
+        <li>
+          Nếu bạn tham gia nhóm học: các chỉ số cho bảng xếp hạng, gồm số từ đã thuộc, số từ học trong ngày và trong tuần,
+          chuỗi ngày, chặng học và bài kiểm tra đạt.
+        </li>
+      </ul>
+      <p>Lịch sử tìm kiếm và ảnh đại diện bạn chọn từ thư viện vẫn ở trên máy.</p>
+      <p>Firebase và các dịch vụ nhận dạng giọng nói có thể đặt máy chủ ngoài Việt Nam.</p>
+
+      <h2>Điều người khác nhìn thấy</h2>
+      <p>
+        Người cùng nhóm thấy tên hiển thị, số từ đã thuộc, chuỗi ngày học, chặng học và số bài kiểm tra đạt của bạn. Họ
+        không thấy email. Các điểm này được lưu ở nơi mà tài khoản đã đăng nhập khác có thể đọc, nên hãy chọn tên hiển
+        thị mà bạn thấy thoải mái khi người khác nhìn thấy.
+      </p>
+      <p>
+        Tên nhóm, tổng điểm và số thành viên hiện trên bảng xếp hạng chung cho mọi người đã đăng nhập. Đừng đặt tên nhóm
+        chứa thông tin riêng tư.
+      </p>
+      <p>Khi bạn báo cáo một người hoặc một nhóm, báo cáo được lưu kèm mã tài khoản của bạn để quản trị viên xem xét.</p>
+
+      <h2>Bản ghi âm khi luyện phát âm</h2>
+      <ul>
+        <li>App chỉ ghi âm khi bạn chạm nút micro, mỗi lần tối đa khoảng 5 giây.</li>
+        <li>
+          Đoạn ghi được gửi qua máy chủ trung gian Cloudflare tới dịch vụ nhận dạng giọng nói bên ngoài: Microsoft Azure,
+          dự phòng là Groq hoặc Google Gemini.
+        </li>
+        <li>File tạm trên điện thoại được xóa sau khi xử lý hoặc khi có lỗi. Máy chủ trung gian chỉ chuyển tiếp, không có bước lưu bản ghi âm.</li>
+        <li>Các dịch vụ bên ngoài lưu dữ liệu bao lâu là theo chính sách của họ.</li>
+      </ul>
+
+      <h2>Quyền trên điện thoại</h2>
+      <p>
+        App hỏi quyền micro khi bạn luyện phát âm, quyền thông báo khi bạn bật nhắc học, và truy cập ảnh khi bạn đổi ảnh
+        đại diện. Bạn từ chối thì vẫn tra từ và học thẻ được. Bản Android có kèm thư viện thống
+        kê Firebase của Google, thư viện này có thể ghi nhận dữ liệu sử dụng cơ bản.
+      </p>
+
+      <h2>Xóa dữ liệu và tài khoản</h2>
+      <ul>
+        <li>Xóa dữ liệu học: Cài đặt, Vùng nguy hiểm, Xóa dữ liệu. Nếu đang đăng nhập, tiến độ trên đám mây cũng bị xóa. Tên, ảnh đại diện và dấu hoàn thành lộ trình vẫn còn trên máy.</li>
+        <li>
+          Xóa tài khoản: Cài đặt, Vùng nguy hiểm, Xóa tài khoản. Bước này xóa hồ sơ và tiến độ trên đám mây, điểm trên
+          bảng xếp hạng và tư cách thành viên nhóm. Gỡ app để xóa toàn bộ dữ liệu trên máy.
+        </li>
+        <li>Nhóm do bạn tạo và báo cáo bạn đã gửi không tự động bị xóa. Hãy giải tán nhóm trước, hoặc viết cho chúng tôi.</li>
+        <li>Ở bản 1.1.4, bước cuối có thể báo lỗi và tài khoản đăng nhập vẫn còn. Khi đó hãy gửi email để chúng tôi xóa nốt.</li>
+      </ul>
+
+      <h2>Trang web này</h2>
+      <p>Trang web chỉ nhớ ngôn ngữ bạn chọn, lưu ngay trong trình duyệt. Mã của trang không có quảng cáo hay công cụ theo dõi.</p>
+
+      <h2>Liên hệ</h2>
+      <p>Mọi câu hỏi về dữ liệu của bạn, xin gửi tới {mail}.</p>
+    </>
+  );
+}
+
+function English() {
+  return (
+    <>
+      <p>
+        FM Dictionary is developed by An Khang Studio. It is free and has no ads. This page explains what the app stores, what
+        it sends and where, and how you can delete your data.
+      </p>
+
+      <h2>Data on your phone</h2>
+      <p>
+        You can use the app without an account. Your progress, saved words, test results, search history and settings then
+        stay on your phone only. The app does not add its own encryption to this data.
+      </p>
+
+      <h2>Data sent when you sign in</h2>
+      <p>You can sign in with email and password, Google or Apple. The app uses Google’s Firebase to store:</p>
+      <ul>
+        <li>Your name and email. With Google or Apple sign-in, it may also store a link to your profile picture.</li>
+        <li>Word progress, including saved words, review dates and pronunciation scores. Test results and your daily goal.</li>
+        <li>
+          If you join a study group: leaderboard figures, meaning words learned, words studied today and this week, streak,
+          stage and tests passed.
+        </li>
+      </ul>
+      <p>Search history and a profile photo picked from your library stay on your phone.</p>
+      <p>Firebase and the speech recognition services may use servers outside Vietnam.</p>
+
+      <h2>What other people can see</h2>
+      <p>
+        People in your group see your display name, words learned, streak, stage and tests passed. They do not see your
+        email. These scores are kept where other signed-in accounts are able to read them, so pick a display name you are
+        comfortable sharing.
+      </p>
+      <p>
+        Each group’s name, total score and member count appear on the app-wide leaderboard for everyone who is signed in.
+        Keep private information out of group names.
+      </p>
+      <p>When you report a person or group, the report is stored with your account ID for an administrator to review.</p>
+
+      <h2>Pronunciation recordings</h2>
+      <ul>
+        <li>The app records only when you tap the microphone, for up to about 5 seconds each time.</li>
+        <li>
+          The clip goes through a Cloudflare relay to an outside speech recognition service: Microsoft Azure, with Groq or
+          Google Gemini as backup.
+        </li>
+        <li>The temporary file on your phone is deleted after processing or an error. The relay only passes the clip on and has no step that saves it.</li>
+        <li>How long the outside services keep data follows their own policies.</li>
+      </ul>
+
+      <h2>Phone permissions</h2>
+      <p>
+        The app asks for the microphone when you practise pronunciation, for notifications when you turn on reminders, and
+        for photo access when you change your profile picture. If you decline, lookup and flashcards still work.
+        The Android version includes Google’s Firebase analytics library, which may record basic usage data.
+      </p>
+
+      <h2>Deleting your data and account</h2>
+      <ul>
+        <li>Study data: Settings, Danger Zone, Reset Data. If you are signed in, your cloud progress is erased too. Your name, profile picture and completed roadmap lessons stay on the phone.</li>
+        <li>
+          Account: Settings, Danger Zone, Delete Account. This removes your cloud profile and progress, leaderboard scores
+          and group memberships. Uninstall the app to clear everything on your phone.
+        </li>
+        <li>Groups you created and reports you sent are not removed automatically. Disband your groups first, or write to us.</li>
+        <li>In version 1.1.4 the last step may show an error and leave your sign-in account in place. If so, email us and we will finish the deletion.</li>
+      </ul>
+
+      <h2>This website</h2>
+      <p>The site only remembers your language choice, stored in your browser. Its code has no ads or tracking tools.</p>
+
+      <h2>Contact</h2>
+      <p>For any question about your data, write to {mail}.</p>
+    </>
+  );
+}
 
 export default function PrivacyPage() {
-  const { t } = useLanguage();
-
   return (
-    <div className="pt-12 pb-24 text-ink">
-      <div className="px-6 max-w-4xl mx-auto">
-        {/* Header */}
-        <div className="mb-12">
-          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-hairline bg-surface-1 text-xs text-ink-muted mb-4">
-            <ShieldCheck className="w-3.5 h-3.5 text-accent-blue" />
-            <span>{t("Chính sách Bảo mật & Quyền riêng tư", "Privacy & Data Protection Policy")}</span>
-          </div>
-          <h1 className="text-3xl md:text-5xl font-semibold tracking-tight text-ink mb-4">
-            {t("Chính sách Bảo mật Thông tin", "Privacy Policy")}
-          </h1>
-          <div className="flex flex-wrap items-center gap-4 text-xs text-ink-muted">
-            <span className="flex items-center gap-1.5">
-              <Clock className="w-3.5 h-3.5" />
-              {t("Cập nhật lần cuối: 21 tháng 10, 2026", "Last updated: October 21, 2026")}
-            </span>
-            <span>•</span>
-            <span>{t("Phiên bản chính sách: 2.1 (Local-First)", "Policy Version: 2.1 (Local-First)")}</span>
-          </div>
+    <>
+      <PageTitle title={<T vi="Quyền riêng tư" en="Privacy" />}>
+        <T vi="Áp dụng cho ứng dụng FM Dictionary. Cập nhật 23/12/2026." en="Applies to the FM Dictionary app. Updated 23 December 2026." />
+      </PageTitle>
+      <article className="page pb-24">
+        <div className="article max-w-prose [&>h2:first-child]:mt-0">
+          <T vi={<Vietnamese />} en={<English />} />
         </div>
-
-        {/* 30-Second Plain Language Summary Box */}
-        <RevealOnScroll>
-          <div className="p-6 md:p-8 rounded-3xl bg-surface-1 border border-hairline mb-12">
-            <div className="flex items-center gap-2 text-xs text-accent-blue mb-2 font-medium">
-              <Lock className="w-4 h-4" />
-              <span>{t("Tóm tắt trong 30 giây (Ngôn ngữ giản dị)", "30-Second Plain Language Summary")}</span>
-            </div>
-            <h2 className="text-lg font-semibold text-ink mb-3">
-              {t(
-                "Chúng tôi không theo dõi bạn, không bán dữ liệu của bạn, và tôn trọng quyền sở hữu cá nhân.",
-                "We do not track you, do not sell your data, and preserve 100% of your data ownership."
-              )}
-            </h2>
-            <ul className="space-y-2 text-xs md:text-sm text-ink-muted leading-relaxed list-disc list-inside">
-              <li>
-                <strong>Local-First:</strong> {t("Tiến độ học tập, lịch sử tra cứu và từ vựng yêu thích được lưu cục bộ trên máy bạn thông qua Hive DB.", "Your study progress, search queries, and bookmarked terms reside solely on your device via Hive DB.")}
-              </li>
-              <li>
-                <strong>Âm thanh & Ghi âm:</strong> {t("Khi luyện phát âm, micro chỉ xử lý tạm thời tại thiết bị hoặc phân tích ngắn hạn; không bao giờ lưu trữ file giọng nói của bạn.", "Microphone input for pronunciation practice is processed ephemerally on-device and is never retained or used for third-party AI training.")}
-              </li>
-              <li>
-                <strong>Không bên thứ ba:</strong> {t("Không nhúng Facebook Pixel, Google Analytics hay bất kỳ mã quảng cáo nào.", "Zero marketing SDKs, zero user telemetry selling, and zero third-party profiling.")}
-              </li>
-            </ul>
-          </div>
-        </RevealOnScroll>
-
-        {/* Detailed Sections */}
-        <div className="space-y-10 text-sm md:text-base text-ink-muted leading-relaxed">
-          {/* Section 1 */}
-          <section className="space-y-3">
-            <h3 className="text-xl font-semibold text-ink flex items-center gap-2">
-              <Database className="w-5 h-5 text-accent-blue" />
-              <span>1. {t("Dữ liệu được lưu trữ cục bộ (Local-First Architecture)", "Locally Stored Data (Local-First)")}</span>
-            </h3>
-            <p>
-              {t(
-                "FM Dictionary được thiết kế để hoạt động hoàn toàn độc lập với máy chủ. Khi bạn cài đặt và sử dụng ứng dụng:",
-                "FM Dictionary is engineered with a strict local-first paradigm. When you run the application:"
-              )}
-            </p>
-            <ul className="list-disc list-inside space-y-1.5 pl-2 text-xs md:text-sm">
-              <li>{t("Từ điển 1,800+ thuật ngữ và các bài test tình huống nằm trực tiếp trong file cài đặt.", "The complete lexicon of 1,800+ terms and scenario drills is embedded directly in the application bundle.")}</li>
-              <li>{t("Hộp từ vựng ôn tập SRS (Spaced Repetition) được tính toán và lưu trong cơ sở dữ liệu Hive DB nội bộ thiết bị.", "SRS memory intervals and flashcard ratings are computed and saved strictly inside local Hive database storage.")}</li>
-              <li>{t("Danh mục yêu thích, lịch sử tìm kiếm và ghi chú không được truyền ra ngoài Internet.", "Favorite collections, search history, and personal engineering notes are never transmitted over external networks.")}</li>
-            </ul>
-          </section>
-
-          {/* Section 2 */}
-          <section className="space-y-3">
-            <h3 className="text-xl font-semibold text-ink flex items-center gap-2">
-              <Mic className="w-5 h-5 text-accent-blue" />
-              <span>2. {t("Quyền Micro & Dữ liệu Luyện phát âm AI", "Microphone Permissions & Audio Data")}</span>
-            </h3>
-            <p>
-              {t(
-                "Để phục vụ tính năng chấm điểm phát âm tiếng Anh kỹ thuật (UK & US):",
-                "To deliver acoustic pronunciation scoring for British and American technical phonetics:"
-              )}
-            </p>
-            <ul className="list-disc list-inside space-y-1.5 pl-2 text-xs md:text-sm">
-              <li>{t("Ứng dụng chỉ xin cấp quyền truy cập Microphone khi bạn nhấn nút 'Luyện phát âm'.", "The app requests microphone access only when you actively trigger the 'Practice Speech' interaction.")}</li>
-              <li>{t("Dữ liệu âm thanh giọng nói của bạn được phân tích tức thời (real-time stream) để đối chiếu âm vị IPA và sẽ tự động xóa ngay khi kết quả chấm điểm hiển thị.", "Voice telemetry is analyzed in real-time buffers to compare IPA phonemes and is discarded immediately after scoring.")}</li>
-              <li>{t("Chúng tôi cam kết KHÔNG ghi âm lén, KHÔNG lưu trữ file âm thanh và KHÔNG sử dụng giọng nói của bạn để huấn luyện mô hình AI thương mại.", "We never record background audio, never store voice recordings on cloud disks, and never use user voice data for commercial model training.")}</li>
-            </ul>
-          </section>
-
-          {/* Section 3 */}
-          <section className="space-y-3">
-            <h3 className="text-xl font-semibold text-ink flex items-center gap-2">
-              <Cookie className="w-5 h-5 text-accent-blue" />
-              <span>3. {t("Website Landing Page & Cookies", "Landing Page Web Cookies")}</span>
-            </h3>
-            <p>
-              {t(
-                "Website giới thiệu này (fm-dictionary.dev) hoạt động dưới dạng trang tĩnh Next.js được triển khai an toàn:",
-                "This official presentation website operates as a static Next.js deployment:"
-              )}
-            </p>
-            <ul className="list-disc list-inside space-y-1.5 pl-2 text-xs md:text-sm">
-              <li>{t("Chúng tôi chỉ sử dụng LocalStorage của trình duyệt để ghi nhớ lựa chọn ngôn ngữ (Tiếng Việt / English) của bạn.", "We only utilize browser LocalStorage to persist your language preference (Vietnamese / English).")}</li>
-              <li>{t("Không có cookie theo dõi quảng cáo của bên thứ ba nào được cài đặt trên trình duyệt của bạn.", "Zero cross-site advertising cookies or behavioral trackers are placed on your machine.")}</li>
-              <li>{t("Bạn có thể xóa toàn bộ dữ liệu này bất cứ lúc nào bằng cách xóa lịch sử duyệt web hoặc bộ nhớ cache của trình duyệt.", "You can purge this at any time by clearing your browser cache and cookies.")}</li>
-            </ul>
-          </section>
-
-          {/* Section 4 */}
-          <section className="space-y-3">
-            <h3 className="text-xl font-semibold text-ink flex items-center gap-2">
-              <FileText className="w-5 h-5 text-semantic-success" />
-              <span>4. {t("Quyền yêu cầu xóa dữ liệu của người dùng", "User Data Deletion Rights")}</span>
-            </h3>
-            <p>
-              {t(
-                "Bạn có toàn quyền kiểm soát dữ liệu của mình bất cứ lúc nào:",
-                "You maintain full, unencumbered rights regarding your data:"
-              )}
-            </p>
-            <ul className="list-disc list-inside space-y-1.5 pl-2 text-xs md:text-sm">
-              <li>{t("Với bản Offline: Vào phần Cài đặt > 'Xóa toàn bộ dữ liệu học tập' để đưa ứng dụng về trạng thái nguyên bản xuất xưởng.", "Offline Mode: Open Settings > 'Reset All Study Data' to permanently wipe all local database records instantly.")}</li>
-              <li>{t("Với tài khoản Cloud Sync: Gửi email tới ankhang.nguyen0704@gmail.com với tiêu đề 'Yêu cầu xóa tài khoản' để xóa vĩnh viễn UID khỏi Firebase trong 48 giờ làm việc.", "Cloud Sync Mode: Email ankhang.nguyen0704@gmail.com with subject 'Account Deletion' to permanently delete all Firebase cloud records within 48 hours.")}</li>
-            </ul>
-          </section>
-
-          {/* Section 5: Version History Changelog */}
-          <section className="p-6 rounded-2xl bg-surface-1 border border-hairline space-y-3">
-            <h4 className="text-base font-semibold text-ink">
-              {t("Lịch sử thay đổi chính sách (Changelog)", "Policy Version History")}
-            </h4>
-            <div className="space-y-3 text-xs text-ink-muted">
-              <div className="flex items-start justify-between pb-1">
-                <span className="text-ink font-semibold">v2.0 • 21/10/2026</span>
-                <span>{t("Chuẩn bị đợt cập nhật lớn: Bổ sung quy định minh bạch về bảo mật âm thanh phát âm và cam kết 0-tracker.", "Major update preparation: Added explicit audio privacy disclosure and zero-tracker guarantee.")}</span>
-              </div>
-              <div className="flex items-start justify-between pb-1">
-                <span className="text-ink font-semibold">v1.1 • 15/07/2026</span>
-                <span>{t("Tối ưu hóa lưu trữ cục bộ Offline-First với Hive DB và cơ chế xóa dữ liệu trực tiếp.", "Refined Local-First Hive DB data handling and instant on-device wipe mechanism.")}</span>
-              </div>
-              <div className="flex items-start justify-between">
-                <span className="text-ink font-semibold">v1.0 • 15/06/2026</span>
-                <span>{t("Công bố chính sách bảo mật ban đầu khi phát hành chính thức trên Apple App Store.", "Initial privacy policy release alongside official Apple App Store launch.")}</span>
-              </div>
-            </div>
-          </section>
-
-          {/* Section 6: Contact */}
-          <section className="p-6 md:p-8 rounded-2xl bg-canvas border border-hairline flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
-            <div>
-              <h4 className="text-base font-semibold text-ink mb-1">
-                {t("Cần hỗ trợ về quyền riêng tư?", "Questions About Your Privacy?")}
-              </h4>
-              <p className="text-xs text-ink-muted">
-                {t(
-                  "Mọi khiếu nại hoặc thắc mắc sẽ được tác giả dự án giải quyết trực tiếp trong 24h.",
-                  "Any privacy requests or audit inquiries are addressed directly by the maintainer within 24 hours."
-                )}
-              </p>
-            </div>
-            <Link
-              href="mailto:ankhang.nguyen0704@gmail.com"
-              className="inline-flex items-center gap-2 px-6 py-2.5 rounded-full bg-ink text-white dark:text-black font-semibold text-xs shrink-0 hover:opacity-90 active:scale-95 transition-transform transition-opacity"
-            >
-              <Mail className="w-3.5 h-3.5" />
-              <span>ankhang.nguyen0704@gmail.com</span>
-            </Link>
-          </section>
-        </div>
-      </div>
-    </div>
+      </article>
+    </>
   );
 }

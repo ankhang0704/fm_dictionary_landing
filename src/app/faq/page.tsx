@@ -1,264 +1,135 @@
-"use client";
-
-import React, { useState, useMemo } from "react";
 import Link from "next/link";
-import { useLanguage } from "@/context/LanguageContext";
-import {
-  Search,
-  HelpCircle,
-  ChevronDown,
-  Mail,
-  ArrowRight,
-  BookOpen,
-  WifiOff,
-  ShieldCheck,
-  Brain,
-} from "lucide-react";
-import { SpotlightCard } from "@/components/SpotlightCard";
-import { RevealOnScroll } from "@/components/RevealOnScroll";
+import { PageTitle } from "@/components/PageTitle";
+import { QuestionGroup, type Question } from "@/components/Questions";
+import { T } from "@/components/T";
+import { pageMetadata } from "@/lib/site";
 
-export default function FAQPage() {
-  const { t } = useLanguage();
-  const [searchQuery, setSearchQuery] = useState<string>("");
-  const [selectedTopic, setSelectedTopic] = useState<string>("all");
-  const [openIndex, setOpenIndex] = useState<number | null>(0);
+export const metadata = pageMetadata(
+  "/faq",
+  "Trả lời về giá, tài khoản, dùng khi mất mạng, lịch ôn tập, phát âm và đồng bộ trong FM Dictionary.",
+);
 
-  const topics = useMemo(
-    () => [
-      { id: "all", name: t("Tất cả chủ đề", "All Topics"), icon: HelpCircle },
-      { id: "general", name: t("Bắt đầu & Chi phí", "Getting Started & Cost"), icon: BookOpen },
-      { id: "methodology", name: t("Phương pháp học & SRS", "Learning & SRS Engine"), icon: Brain },
-      { id: "tech", name: t("Công nghệ & Offline", "Technology & Offline"), icon: WifiOff },
-      { id: "privacy", name: t("Quyền riêng tư & Dữ liệu", "Privacy & Data Safety"), icon: ShieldCheck },
-    ],
-    [t]
-  );
+const start: Question[] = [
+  {
+    q: { vi: "App có mất phí không?", en: "Does the app cost anything?" },
+    a: { vi: "Không. App miễn phí trên App Store và không có quảng cáo.", en: "No. The app is free on the App Store and has no ads." },
+  },
+  {
+    q: { vi: "Tôi có cần tạo tài khoản không?", en: "Do I need an account?" },
+    a: {
+      vi: "Không cần để tra từ và học. Ở bước đăng nhập khi mở app lần đầu, chọn “Tiếp tục cục bộ”. Bạn chỉ cần tài khoản để chấm phát âm, đồng bộ, vào nhóm học và nhận từ vựng, bài kiểm tra mới.",
+      en: "Not to look up words or study. At the sign-in step on first launch, choose “Continue Locally”. You need an account only for pronunciation scoring, sync, study groups and new word or test updates.",
+    },
+  },
+  {
+    q: { vi: "App chạy trên máy nào?", en: "Which phones does it run on?" },
+    a: {
+      vi: "iPhone và iPad dùng iOS hoặc iPadOS 15 trở lên. Trên Android, bạn cài bằng file APK. App hiện chưa có trên Google Play.",
+      en: "iPhone and iPad on iOS or iPadOS 15 and later. On Android you install an APK file. The app is not on Google Play yet.",
+    },
+  },
+  {
+    q: { vi: "Không có mạng thì dùng được gì?", en: "What works without a connection?" },
+    a: {
+      vi: "Tra từ, thẻ ghi nhớ, ôn tập, quiz, 50 bài kiểm tra, từ đã lưu và lộ trình. Nghe đọc từ khi mất mạng còn tùy điện thoại đã có giọng tiếng Anh dùng ngoại tuyến hay chưa.",
+      en: "Lookup, flashcards, reviews, quizzes, the 50 tests, saved words and the roadmap. Hearing words offline depends on whether your phone has an offline English voice installed.",
+    },
+  },
+];
 
-  const faqs = useMemo(
-    () => [
-      {
-        topic: "general",
-        question: t("FM Dictionary có hoàn toàn miễn phí không?", "Is FM Dictionary completely free?"),
-        answer: t(
-          "Có. FM Dictionary là một dự án cộng đồng hoàn toàn miễn phí (100% Free Community Project) phi lợi nhuận dành riêng cho cộng đồng kỹ sư và nhà quản lý cơ sở vật chất (Facility Management). Toàn bộ 1,800+ thuật ngữ, âm thanh phát âm và bài kiểm tra tình huống đều có thể truy cập không giới hạn mà không mất bất kỳ khoản phí nào, không có quảng cáo và không có gói nạp tiền.",
-          "Yes. FM Dictionary is a 100% free non-profit community project dedicated to building engineers and facility managers. All 1,800+ terms, audio pronunciations, and scenario quizzes are accessible with zero subscriptions, zero microtransactions, and zero ads."
-        ),
-      },
-      {
-        topic: "general",
-        question: t("Ứng dụng dành cho những đối tượng nào?", "Who is this application built for?"),
-        answer: t(
-          "Ứng dụng được thiết kế chuyên biệt cho: (1) Kỹ sư MEP, Chiller, HVAC, PCCC, Điện toà nhà; (2) Trưởng ban Quản lý toà nhà, Giám đốc Kỹ thuật; (3) Sinh viên các ngành Nhiệt lạnh, Điện công trình, Kỹ thuật xây dựng; (4) Chuyên viên vận hành toà nhà chuẩn bị thi các chứng chỉ quốc tế như IFMA FMP, LEED AP, hoặc ASHRAE.",
-          "The app is tailored for: (1) MEP, HVAC, Chiller, Fire Protection, and Electrical site engineers; (2) Facility Managers and Chief Technical Officers; (3) Building engineering and HVAC university students; (4) Professionals preparing for international accreditations such as IFMA FMP, LEED AP, or ASHRAE certifications."
-        ),
-      },
-      {
-        topic: "methodology",
-        question: t("Thuật toán Spaced Repetition (SRS) hoạt động như thế nào?", "How does the Spaced Repetition (SRS) algorithm work?"),
-        answer: t(
-          "FM Dictionary tích hợp biến thể thuật toán SM-2 dựa trên đường cong lãng quên Ebbinghaus. Khi bạn đánh giá mức độ ghi nhớ của một từ vựng, thuật toán sẽ tự động tính toán thời điểm chính xác bạn sắp quên để đưa từ đó vào danh sách ôn tập. Nhờ đó, bạn chỉ mất 10-15 phút mỗi ngày nhưng tỷ lệ lưu giữ kiến thức lên tới 85-92%.",
-          "FM Dictionary utilizes an optimized SM-2 spaced repetition algorithm based on Ebbinghaus's forgetting curve. As you rate your recall, the engine calculates the exact interval before decay occurs, scheduling targeted reviews. This yields 85-92% long-term retention with just 10-15 minutes of daily practice."
-        ),
-      },
-      {
-        topic: "methodology",
-        question: t("Hệ thống âm thanh phát âm chuẩn kép UK/US lấy nguồn từ đâu?", "Where do the dual UK/US pronunciations come from?"),
-        answer: t(
-          "Hệ thống phát âm được ghi nhận theo chuẩn ký hiệu ngữ âm quốc tế (IPA). Chúng tôi cung cấp cả hai giọng đọc chuẩn: Anh - Anh (RP/BBC Standard) và Anh - Mỹ (General American), đặc biệt tập trung vào các từ viết tắt chuyên ngành (HVAC, AHU, VAV, NFPA, ASHRAE, Legionella) thường bị phát âm sai trong môi trường công trường.",
-          "Phonetic transcriptions strictly adhere to the International Phonetic Alphabet (IPA). Audio samples feature dual standard studio pronunciations (British RP and General American), paying special attention to technical acronyms and building automation jargon commonly mispronounced in site handovers."
-        ),
-      },
-      {
-        topic: "tech",
-        question: t("Ứng dụng có thể sử dụng hoàn toàn khi không có mạng (Offline) không?", "Can I use the app completely offline in plant rooms?"),
-        answer: t(
-          "Hoàn toàn được. Toàn bộ cơ sở dữ liệu hơn 1,800 thuật ngữ, định nghĩa, ví dụ kỹ thuật và hệ thống lưu trữ tiến độ học tập đều được đóng gói sẵn trong bộ nhớ cục bộ bằng Hive database. Bạn có thể sử dụng trơn tru tại tầng hầm, trạm biến áp, phòng máy Chiller hay phòng máy phát điện mà không cần kết nối Internet.",
-          "Absolutely. The entire database of 1,800+ terms, definitions, engineering context, and progress trackers is embedded locally via Hive storage. You can perform rapid lookups inside reinforced concrete plant basements, transformer rooms, or chiller enclosures with zero network reception."
-        ),
-      },
-      {
-        topic: "tech",
-        question: t("FM Dictionary hỗ trợ các nền tảng thiết bị nào?", "Which platforms and operating systems are supported?"),
-        answer: t(
-          "FM Dictionary đã có mặt chính thức trên Apple App Store cho iPhone/iPad. Đối với thiết bị Android, người dùng có thể tải bản cài đặt file APK trực tiếp (phiên bản trên Google Play đang trong quá trình chuẩn bị). Ngoài ra, ứng dụng còn hỗ trợ bản Web và Windows Desktop.",
-          "FM Dictionary is officially live on the Apple App Store for iOS. For Android, a direct APK installer is available (Google Play release is in progress). Web and Windows Desktop versions are also supported."
-        ),
-      },
-      {
-        topic: "privacy",
-        question: t("Dữ liệu của tôi có bị thu thập hoặc chia sẻ cho bên thứ ba không?", "Is my data collected or shared with third parties?"),
-        answer: t(
-          "Không. Chúng tôi tôn trọng quyền riêng tư 100%. Không có bất kỳ phần mềm theo dõi hành vi, mã thu thập dữ liệu quảng cáo hay bên thứ ba nào can thiệp. Mọi ghi chú, lịch sử học tập và danh mục yêu thích đều nằm lại trên chính thiết bị của bạn.",
-          "No. We enforce strict local-first privacy. There is zero telemetry tracking, zero marketing SDKs, and zero third-party data selling. Your custom notes, favorites, and quiz statistics stay strictly on your local device."
-        ),
-      },
-      {
-        topic: "privacy",
-        question: t("Làm thế nào để sao lưu hoặc khôi phục dữ liệu học tập khi đổi máy?", "How do I backup or transfer my learning data?"),
-        answer: t(
-          "Trong phiên bản đồng bộ đám mây tùy chọn (Firebase), bạn có thể đăng nhập bằng tài khoản để lưu trữ đám mây. Nếu không đăng nhập, bạn hoàn toàn có thể sử dụng chế độ Khách (Guest) và xuất tệp sao lưu dữ liệu cục bộ an toàn trong phần Cài đặt.",
-          "In our optional cloud sync configuration, you can sign in to backup progress to secure Firebase RTDB. Alternatively, you can remain completely offline in Guest mode and export your database backup file anytime from the Settings drawer."
-        ),
-      },
-    ],
-    [t]
-  );
+const learning: Question[] = [
+  {
+    q: { vi: "Vì sao gõ tiếng Việt không dấu không ra kết quả?", en: "Why does Vietnamese without accents find nothing?" },
+    a: {
+      vi: "Ô tìm kiếm trong app cần tiếng Việt đủ dấu: “phòng” có kết quả, “phong” thì không. Ô tra thử trên trang web này chấp nhận cả hai cách gõ.",
+      en: "Search in the app needs full Vietnamese accents: “phòng” finds words, “phong” does not. The sample search on this website accepts both.",
+    },
+  },
+  {
+    q: { vi: "App hẹn ngày ôn như thế nào?", en: "How does the app schedule reviews?" },
+    a: {
+      vi: "Bấm Nhớ liên tiếp thì khoảng cách tăng dần: 1, 3, 7 rồi 30 ngày. Bấm Quên thì từ đó quay lại sau 10 phút và tính lại từ đầu.",
+      en: "Each Remembered in a row widens the gap: 1, 3, 7, then 30 days. Forgot brings the word back in 10 minutes and starts over.",
+    },
+  },
+  {
+    q: { vi: "Bậc A1 đến C2 trong app có phải trình độ CEFR không?", en: "Are levels A1 to C2 my CEFR level?" },
+    a: {
+      vi: "Không. App xếp bậc theo số thuật ngữ bạn đã thuộc. Bậc này không thay cho chứng chỉ tiếng Anh.",
+      en: "No. The app sets your level from how many terms you have learned. It does not stand in for an English certificate.",
+    },
+  },
+  {
+    q: { vi: "Quiz và bài kiểm tra khác nhau thế nào?", en: "How do quizzes and tests differ?" },
+    a: {
+      vi: "Quiz do bạn tự tạo từ thuật ngữ, cần đúng 90% để đạt, riêng quiz 5 câu cần đúng 4. 50 bài kiểm tra có sẵn câu hỏi tiếng Anh về công việc quản lý tòa nhà, mỗi câu 60 giây, cần đúng 80% để mở bài kế tiếp.",
+      en: "You build quizzes from the terms and pass at 90%, or 4 out of 5 on a five-question quiz. The 50 tests have fixed questions in English about facility work, 60 seconds each, and need 80% to unlock the next one.",
+    },
+  },
+];
 
-  const filteredFaqs = useMemo(() => {
-    return faqs.filter((faq) => {
-      const matchTopic = selectedTopic === "all" || faq.topic === selectedTopic;
-      const query = searchQuery.toLowerCase().trim();
-      const matchQuery =
-        !query ||
-        faq.question.toLowerCase().includes(query) ||
-        faq.answer.toLowerCase().includes(query);
-      return matchTopic && matchQuery;
-    });
-  }, [faqs, selectedTopic, searchQuery]);
+const voice: Question[] = [
+  {
+    q: { vi: "Giọng đọc trong app là của ai?", en: "Whose voice reads the words?" },
+    a: {
+      vi: "Đó là giọng đọc có sẵn trên điện thoại của bạn, không phải bản ghi âm. Vì vậy giọng UK và US nghe khác nhau tùy máy.",
+      en: "It is your phone’s built-in voice, not a recording. How the UK and US accents sound therefore varies by phone.",
+    },
+  },
+  {
+    q: { vi: "Điểm phát âm có chính xác không?", en: "How accurate is the pronunciation score?" },
+    a: {
+      vi: "Hãy xem đó là gợi ý để luyện. App so chữ mà máy nghe được với thuật ngữ trên thẻ, không phân tích trọng âm hay từng âm.",
+      en: "Treat it as a practice hint. The app compares the text it heard with the term on the card. It does not analyse stress or individual sounds.",
+    },
+  },
+  {
+    q: { vi: "Đoạn ghi âm của tôi đi đâu?", en: "Where does my recording go?" },
+    a: {
+      vi: "App gửi đoạn ghi âm qua máy chủ trung gian Cloudflare tới dịch vụ nhận dạng giọng nói bên ngoài, rồi xóa file tạm trên máy. Các dịch vụ đó lưu dữ liệu bao lâu là theo chính sách của họ. Trang Quyền riêng tư có đầy đủ chi tiết.",
+      en: "The app sends it through a Cloudflare relay to an outside speech recognition service, then deletes the temporary file on your phone. How long those services keep data follows their own policies. The Privacy page has the details.",
+    },
+  },
+];
 
+const account: Question[] = [
+  {
+    q: { vi: "Đổi điện thoại thì có mất tiến độ không?", en: "Will I lose my progress on a new phone?" },
+    a: {
+      vi: "Trước khi đổi máy, hãy đăng nhập rồi bấm đồng bộ trong Hồ sơ hoặc Cài đặt. Tiến độ học từ, từ đã lưu và kết quả bài kiểm tra sẽ theo tài khoản. Lịch sử tìm kiếm và ảnh đại diện chọn từ máy thì không. Mục tiêu mỗi ngày và giờ nhắc học cũng cần đặt lại.",
+      en: "Before you switch, sign in and tap sync in Profile or Settings. Word progress, saved words and test results follow your account. Search history and a photo picked from your phone do not. You also need to set your daily goal and reminder again.",
+    },
+  },
+  {
+    q: { vi: "Người cùng nhóm thấy gì về tôi?", en: "What can people in my group see?" },
+    a: {
+      vi: "Tên hiển thị, số từ đã thuộc, chuỗi ngày học, chặng học và số bài kiểm tra đạt. Họ không thấy email của bạn. Tên nhóm và tổng điểm của nhóm còn hiện trên bảng xếp hạng chung.",
+      en: "Your display name, words learned, streak, stage and tests passed. They do not see your email. Your group’s name and total score also appear on the app-wide leaderboard.",
+    },
+  },
+  {
+    q: { vi: "Làm sao để xóa tài khoản?", en: "How do I delete my account?" },
+    a: {
+      vi: "Mở Hồ sơ, bấm biểu tượng menu ở đầu màn hình, vào Cài đặt, kéo tới Vùng nguy hiểm rồi chọn Xóa tài khoản. Bạn cần có mạng và xác nhận đăng nhập lại. Ở bản 1.1.4, bước cuối có thể báo lỗi và tài khoản đăng nhập vẫn còn. Khi đó hãy gửi email để chúng tôi xóa nốt.",
+      en: "Open Profile, tap the menu icon at the top, go to Settings, scroll to Danger Zone and choose Delete Account. You need a connection and must sign in again to confirm. In version 1.1.4 the last step may show an error and leave your sign-in account in place. If so, email us and we will finish it.",
+    },
+  },
+];
+
+export default function FaqPage() {
   return (
-    <div className="pt-12 pb-24 text-ink">
-      {/* Header & Search */}
-      <section className="px-6 max-w-4xl mx-auto mb-16 text-center">
-        <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-hairline bg-surface-1 text-xs text-ink-muted mb-6">
-          <HelpCircle className="w-3.5 h-3.5 text-accent-blue" />
-          <span>{t("Trung tâm Giải đáp Thắc mắc", "Knowledge Base & FAQ")}</span>
-        </div>
-
-        <h1 className="text-4xl md:text-5xl font-semibold tracking-tight leading-tight mb-4">
-          {t("Câu hỏi thường gặp về FM Dictionary", "Frequently Asked Questions")}
-        </h1>
-        <p className="text-base md:text-lg text-ink-muted max-w-xl mx-auto mb-8">
-          {t(
-            "Tìm kiếm câu trả lời nhanh chóng về phương pháp học, tính năng offline và độ bảo mật cục bộ.",
-            "Instant answers regarding learning methodology, offline support, and local data security."
-          )}
-        </p>
-
-        {/* Search Bar */}
-        <div className="relative max-w-xl mx-auto mb-8">
-          <Search className="w-5 h-5 absolute left-4 top-1/2 -translate-y-1/2 text-ink-muted" />
-          <input
-            type="text"
-            value={searchQuery}
-            onChange={(e) => setSearchQuery(e.target.value)}
-            placeholder={t(
-              "Tìm kiếm câu hỏi (vd: offline, chi phí, SRS, phát âm...)",
-              "Search questions (e.g. offline, cost, SRS algorithm, audio...)"
-            )}
-            className="w-full pl-12 pr-4 py-3.5 rounded-2xl bg-surface-1 border border-ink-muted text-ink text-sm placeholder:text-ink-muted focus:outline-none focus:border-accent-blue transition-colors"
-          />
-        </div>
-
-        {/* Topic Filters */}
-        <div className="flex flex-wrap justify-center gap-2">
-          {topics.map((tItem) => {
-            const Icon = tItem.icon;
-            const isSelected = selectedTopic === tItem.id;
-            return (
-              <button
-                key={tItem.id}
-                onClick={() => setSelectedTopic(tItem.id)}
-                className={`flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-medium transition-colors border ${
-                  isSelected
-                    ? "bg-ink text-white dark:text-black font-semibold border-transparent"
-                    : "bg-surface-1 text-ink-muted hover:text-ink hover:bg-surface-2 border-hairline"
-                }`}
-              >
-                <Icon className="w-3.5 h-3.5" />
-                <span>{tItem.name}</span>
-              </button>
-            );
-          })}
-        </div>
-      </section>
-
-      {/* Accordion List */}
-      <section className="px-6 max-w-3xl mx-auto mb-20">
-        <div className="space-y-3">
-          {filteredFaqs.map((faq, index) => {
-            const isOpen = openIndex === index;
-            return (
-              <RevealOnScroll key={index} delay={Math.min(index * 60, 400)}>
-                <div
-                  className="rounded-2xl bg-surface-1 border border-hairline overflow-hidden transition-colors"
-                >
-                  <button
-                    onClick={() => setOpenIndex(isOpen ? null : index)}
-                    className="w-full p-6 text-left flex items-center justify-between gap-4"
-                  >
-                    <span className="text-base font-semibold text-ink leading-snug">
-                      {faq.question}
-                    </span>
-                    <ChevronDown
-                      className={`w-5 h-5 text-ink-muted transition-transform shrink-0 ${
-                        isOpen ? "rotate-180 text-ink" : ""
-                      }`}
-                    />
-                  </button>
-
-                  {isOpen && (
-                    <div className="px-6 pb-6 pt-2 text-sm text-ink-muted leading-relaxed">
-                      {faq.answer}
-                    </div>
-                  )}
-                </div>
-              </RevealOnScroll>
-            );
-          })}
-
-          {filteredFaqs.length === 0 && (
-            <div className="text-center py-12 p-8 rounded-2xl bg-surface-1 border border-hairline">
-              <p className="text-ink-muted text-sm mb-4">
-                {t(
-                  "Không tìm thấy câu trả lời phù hợp với từ khóa của bạn.",
-                  "No matching results found for your query."
-                )}
-              </p>
-              <button
-                onClick={() => {
-                  setSearchQuery("");
-                  setSelectedTopic("all");
-                }}
-                className="text-xs text-accent-blue font-semibold hover:underline"
-              >
-                {t("Xem lại tất cả câu hỏi", "Reset filter to view all questions")}
-              </button>
-            </div>
-          )}
-        </div>
-      </section>
-
-      {/* Still Have Questions CTA */}
-      <section className="px-6 max-w-4xl mx-auto">
-        <SpotlightCard className="p-8 md:p-12 rounded-3xl bg-surface-1 border border-hairline text-center">
-          <h2 className="text-2xl font-bold text-ink mb-3">
-            {t("Bạn còn thắc mắc kỹ thuật nào khác?", "Still Have Technical Questions?")}
-          </h2>
-          <p className="text-xs md:text-sm text-ink-muted max-w-md mx-auto mb-8 leading-relaxed">
-            {t(
-              "Đội ngũ phát triển dự án sẵn sàng hỗ trợ giải đáp về cài đặt ứng dụng, đóng góp thuật ngữ hoặc chia sẻ tài liệu học tập.",
-              "Our project team is ready to assist with app setup questions, terminology proposals, or learning resources."
-            )}
-          </p>
-          <div className="flex flex-wrap justify-center gap-4">
-            <Link
-              href="/contact"
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-ink text-white dark:text-black font-semibold text-xs hover:opacity-90 active:scale-95 transition-transform transition-opacity"
-            >
-              <Mail className="w-4 h-4" />
-              <span>{t("Gửi câu hỏi hỗ trợ", "Contact Support Team")}</span>
-            </Link>
-            <a
-              href="mailto:ankhang.nguyen0704@gmail.com"
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-canvas border border-hairline text-ink font-semibold text-xs hover:bg-surface-2 transition-colors"
-            >
-              <span>{t("Email: ankhang.nguyen0704@gmail.com", "Direct Email")}</span>
-              <ArrowRight className="w-3.5 h-3.5" />
-            </a>
-          </div>
-        </SpotlightCard>
-      </section>
-    </div>
+    <>
+      <PageTitle title={<T vi="Hỏi đáp" en="Questions and answers" />} />
+      <QuestionGroup title={{ vi: "Bắt đầu", en: "Getting started" }} items={start} />
+      <QuestionGroup title={{ vi: "Học và ôn tập", en: "Studying" }} items={learning} />
+      <QuestionGroup title={{ vi: "Nghe và phát âm", en: "Listening and speaking" }} items={voice} />
+      <QuestionGroup title={{ vi: "Tài khoản và dữ liệu", en: "Account and data" }} items={account} />
+      <p className="page pb-20 pt-8 text-lg">
+        <T vi="Không thấy câu hỏi của bạn? " en="Can’t find your question? " />
+        <Link href="/contact" className="link">
+          <T vi="Gửi email cho chúng tôi" en="Email us" />
+        </Link>
+      </p>
+    </>
   );
 }
