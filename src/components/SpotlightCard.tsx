@@ -31,7 +31,7 @@ export const SpotlightCard: React.FC<SpotlightCardProps> = ({
       const y = e.clientY - rect.top;
       const color =
         spotlightColor || "var(--spotlight-color, rgba(0, 153, 255, 0.12))";
-      spotlightRef.current.style.background = `radial-gradient(550px circle at ${x}px ${y}px, ${color}, transparent 70%)`; /* taste-skill-ignore */
+      spotlightRef.current.style.background = `radial-gradient(550px circle at ${x}px ${y}px, ${color}, transparent 70%)`;
     },
     [spotlightColor]
   );

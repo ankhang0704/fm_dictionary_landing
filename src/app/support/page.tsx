@@ -182,7 +182,7 @@ export default function SupportPage() {
       <section className="px-6 max-w-5xl mx-auto mb-20" data-ui="true">
         <RevealOnScroll>
           <SpotlightCard className="p-6 sm:p-10 rounded-3xl bg-surface-1 border border-hairline">
-            <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-8 pb-6 border-b border-hairline"> {/* taste-skill-ignore */}
+            <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-8 pb-6 border-b border-hairline">
               <div>
                 <div className="inline-flex items-center gap-2 text-xs font-semibold text-accent-blue mb-1">
                   <Terminal className="w-4 h-4" />
@@ -270,7 +270,7 @@ export default function SupportPage() {
             </div>
 
             {/* Step 3: Trigger Mailto with Generated Structured Payload */}
-            <div className="flex flex-col sm:flex-row items-center justify-between gap-4 pt-4 border-t border-hairline"> {/* taste-skill-ignore */}
+            <div className="flex flex-col sm:flex-row items-center justify-between gap-4 pt-4 border-t border-hairline">
               <p className="text-xs text-ink-muted">
                 {t(
                   "Email sẽ mở với nội dung và tiêu đề được chuẩn bị sẵn trong ứng dụng gửi thư của bạn.",
@@ -335,7 +335,7 @@ export default function SupportPage() {
                   </div>
 
                   {guide.actionHref && (
-                    <div className="pt-3 border-t border-hairline"> {/* taste-skill-ignore */}
+                    <div className="pt-3 border-t border-hairline">
                       <Link
                         href={guide.actionHref}
                         className="inline-flex items-center gap-1.5 text-xs text-accent-blue font-semibold hover:underline"
@@ -383,7 +383,7 @@ export default function SupportPage() {
               target="_blank"
               rel="noopener noreferrer"
               data-ui="true"
-              className="inline-flex items-center gap-2 bg-surface-2 text-ink hover:text-accent-blue border border-hairline text-xs font-semibold px-5 py-2.5 rounded-full hover:bg-surface-1 transition-colors" /* taste-skill-ignore */
+              className="inline-flex items-center gap-2 bg-surface-2 text-ink hover:text-accent-blue border border-hairline text-xs font-semibold px-5 py-2.5 rounded-full hover:bg-surface-1 transition-colors"
             >
               <Download className="w-3.5 h-3.5 shrink-0" />
               <span>{t("Tải Android APK", "Get Android APK")}</span>
@@ -393,7 +393,7 @@ export default function SupportPage() {
       </section>
 
       {/* 5. Navigation Shortcuts Footer Row */}
-      <div className="px-6 max-w-5xl mx-auto flex flex-wrap items-center justify-between gap-4 pt-6 border-t border-hairline text-xs text-ink-muted"> {/* taste-skill-ignore */}
+      <div className="px-6 max-w-5xl mx-auto flex flex-wrap items-center justify-between gap-4 pt-6 border-t border-hairline text-xs text-ink-muted">
         <div className="flex items-center gap-2">
           <ShieldCheck className="w-4 h-4 text-semantic-success" />
           <span>{t("Cho biết thiết bị và phiên bản. Không gửi mật khẩu cá nhân.", "State device and app version. Never send personal passwords.")}</span>

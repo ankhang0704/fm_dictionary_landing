@@ -1,7 +1,3 @@
-/* Hallmark · shape: kept with new product-led compositions · genre: editorial · theme: FM Dictionary brand · redesign: full
- * paper: Framer dark/light · accent: engineering blue · display: Inter · body: Inter · hero: product-led · nav: plain wordmark · footer: support mast · signature: real 1.1.3 app screens
- * axes: dark-light/Inter/blue · posture: field reference · contrast: checked, one brand-blue contrast warning · fold: checked · v2.0.0 */
-/* Hallmark · pre-emit critique: P4 H4 E4 S5 R4 V4 · weakest: E, replaced outdated product proof with current app captures */
 @import "./tokens.css";
 @import "./base.css" layer(base);
 @tailwind base;

@@ -33,7 +33,7 @@ const ThreeHeroCanvas = dynamic(
         className="w-full h-[440px] sm:h-[490px] lg:h-[530px] flex flex-col items-center justify-center rounded-2xl bg-surface-1 border border-hairline"
       >
         <div className="w-10 h-10 rounded-xl bg-accent-blue/15 flex items-center justify-center mb-3">
-          <div className="w-4 h-4 border-2 border-accent-blue border-t-transparent rounded-full animate-spin" /> {/* taste-skill-ignore */}
+          <div className="w-4 h-4 border-2 border-accent-blue border-t-transparent rounded-full animate-spin" />
         </div>
         <div className="text-xs text-ink-muted font-medium">Khởi tạo 3D WebGL Digital Twin...</div>
       </div>
@@ -204,7 +204,7 @@ export default function Home() {
                     target="_blank"
                     rel="noopener noreferrer"
                     data-ui="true"
-                    className="w-full sm:w-auto text-center inline-flex items-center justify-center gap-2 bg-surface-2 text-ink hover:text-accent-blue border border-hairline hover:border-accent-blue/40 font-medium text-base px-6 py-3.5 rounded-full hover:bg-surface-1 transition-colors" /* taste-skill-ignore */
+                    className="w-full sm:w-auto text-center inline-flex items-center justify-center gap-2 bg-surface-2 text-ink hover:text-accent-blue border border-hairline hover:border-accent-blue/40 font-medium text-base px-6 py-3.5 rounded-full hover:bg-surface-1 transition-colors"
                   >
                     <Download size={18} />
                     <span>{t("Tải Android APK", "Get Android APK")}</span>
@@ -280,7 +280,7 @@ export default function Home() {
                   {/* Floating Telemetry Badge 1: Query Latency */}
                   <div
                     data-ui="true"
-                    className="absolute -top-3 -left-2 sm:-left-6 z-30 bg-surface-1 border border-hairline rounded-2xl px-3.5 py-2 flex items-center gap-2.5 text-xs" /* taste-skill-ignore */
+                    className="absolute -top-3 -left-2 sm:-left-6 z-30 bg-surface-1 border border-hairline rounded-2xl px-3.5 py-2 flex items-center gap-2.5 text-xs"
                   >
                     <div className="w-7 h-7 rounded-lg bg-emerald-500/15 text-emerald-400 flex items-center justify-center font-bold text-xs shrink-0">
                       <Zap size={14} className="text-emerald-400" />
@@ -335,7 +335,7 @@ export default function Home() {
                   {/* Floating Telemetry Badge 2: Dual IPA Phonetics */}
                   <div
                     data-ui="true"
-                    className="absolute -bottom-3 -right-2 sm:-right-6 z-30 bg-surface-1 border border-hairline rounded-2xl px-3.5 py-2 flex items-center gap-2.5 text-xs" /* taste-skill-ignore */
+                    className="absolute -bottom-3 -right-2 sm:-right-6 z-30 bg-surface-1 border border-hairline rounded-2xl px-3.5 py-2 flex items-center gap-2.5 text-xs"
                   >
                     <div className="w-7 h-7 rounded-lg bg-accent-blue/15 text-accent-blue flex items-center justify-center font-bold text-xs shrink-0">
                       IPA

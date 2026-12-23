@@ -4,18 +4,12 @@ Welcome AI Agent! This repository hosts the official standalone landing page web
 
 ---
 
-## 1. Modular Guides Index
+## 1. Guides
 
-* **📂 Rules (`.agents/rules/`)**:
-  * `frontend.md`: Next.js 15 App Router conventions, Tailwind CSS rules, Framer Dark tokens, and React 19 best practices.
-  * `global.md`: TypeScript strict standards, code simplicity, component file organization, and clean code hygiene.
-  * `security.md`: Web security standards, sanitized input handling, and secure metadata headers.
-  * `DESIGN.md`: Primary design constitution (Framer Dark Futuristic Architecture).
-* **📂 Skills (`.agents/skills/`)**:
-  * `taste-skill`: Official tasteskill v2 anti-slop frontend skill (Leonxlnx/taste-skill) with curated directions, library datasets, real-browser inspector, and screenshot evaluation loop.
-  * `handoff`: Session handover generator tracking milestones and verification logs.
-  * `threejs-optimiser`: Best practices for 60fps WebGL/Three.js rendering, canvas lifecycle, and low-power fallbacks.
-  * `seo-audit`: OpenGraph, meta tags, sitemap, and Lighthouse performance checks.
+* [`DESIGN.md`](DESIGN.md): The design system for both dark and light themes. It overrides any design skill.
+* [`HANDOFF.md`](HANDOFF.md): Notes from the last session.
+* General rules and skills come from the maintainer's personal plugin. Keep only project-specific guidance in this repository.
+* Commit messages follow Conventional Commits: `<type>(<scope>): <message>`.
 
 ---
 
@@ -35,5 +29,5 @@ Welcome AI Agent! This repository hosts the official standalone landing page web
 ## 3. Behavioral Principles
 
 1. **Simplicity First**: Write clean, concise code. Do not introduce speculative abstractions or unnecessary runtime state.
-2. **Zero Visual Slop**: Adhere strictly to `DESIGN.md`. Near-black canvases, hairline borders (`#262626`), high-contrast white pill CTAs, and disciplined spotlight glows.
+2. **Zero Visual Slop**: Adhere strictly to `DESIGN.md` in both dark and light themes.
 3. **Accessibility & Responsive**: Test all layouts from 360px mobile viewports up to 4K displays.

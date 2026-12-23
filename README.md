@@ -18,7 +18,7 @@
   * **Legal (`/privacy`, `/terms`)**: Local-first privacy disclosures and terms of service.
   * **404 Not Found (`/not-found`)**: Atmospheric branded error screen with recovery navigation.
 * **Bilingual Support**: Instant toggle between Tiếng Việt and English.
-* **Complete AI Agent Governance**: Pre-configured with `AGENTS.md`, `DESIGN.md`, `.agents/rules/`, and `.agents/skills/`.
+* **AI Agent Guidance**: Project guidance for coding agents in `AGENTS.md` and `DESIGN.md`.
 
 ---
 
