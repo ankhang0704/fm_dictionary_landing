@@ -81,6 +81,24 @@ function Vietnamese() {
         <li>Ở bản 1.1.4, bước cuối có thể báo lỗi và tài khoản đăng nhập vẫn còn. Khi đó hãy gửi email để chúng tôi xóa nốt.</li>
       </ul>
 
+      <h2>Quyền của bạn với dữ liệu</h2>
+      <p>
+        Theo Luật Bảo vệ dữ liệu cá nhân 2025 của Việt Nam, bạn có quyền biết dữ liệu của mình được dùng ra sao, đồng ý hoặc
+        từ chối, rút lại đồng ý, xem, sửa, yêu cầu cung cấp, xóa, hạn chế hoặc phản đối việc xử lý. Bạn cũng có quyền khiếu
+        nại, tố cáo hoặc khởi kiện theo quy định của pháp luật.
+      </p>
+      <p>Một số việc bạn tự làm được ngay:</p>
+      <ul>
+        <li>Sửa tên hiển thị trong Hồ sơ.</li>
+        <li>Ngừng gửi bản ghi âm: tắt quyền micro của app trong cài đặt điện thoại.</li>
+        <li>Ngừng đồng bộ dữ liệu mới: đăng xuất. Dữ liệu đã gửi vẫn còn trên đám mây cho tới khi bạn xóa.</li>
+        <li>Xóa dữ liệu học hoặc tài khoản theo hướng dẫn ở mục trên.</li>
+      </ul>
+      <p>
+        Với các yêu cầu khác, hãy gửi email tới {mail} từ địa chỉ bạn dùng để đăng nhập và nói rõ bạn muốn làm gì. Việc rút
+        lại đồng ý không ảnh hưởng tới phần dữ liệu đã xử lý trước đó.
+      </p>
+
       <h2>Trang web này</h2>
       <p>Trang web chỉ nhớ ngôn ngữ bạn chọn, lưu ngay trong trình duyệt. Mã của trang không có quảng cáo hay công cụ theo dõi.</p>
 
@@ -158,6 +176,24 @@ function English() {
         <li>In version 1.1.4 the last step may show an error and leave your sign-in account in place. If so, email us and we will finish the deletion.</li>
       </ul>
 
+      <h2>Your rights over your data</h2>
+      <p>
+        Under Vietnam’s 2025 Personal Data Protection Law, you have the right to know how your data is used, to agree or
+        refuse, to withdraw your consent, and to view, correct, request a copy of, delete, restrict or object to the
+        processing of your data. You may also file a complaint, a denunciation or a lawsuit as the law provides.
+      </p>
+      <p>Some of this you can do yourself right away:</p>
+      <ul>
+        <li>Change your display name in Profile.</li>
+        <li>Stop sending recordings: turn off the app’s microphone permission in your phone settings.</li>
+        <li>Stop syncing new data: sign out. Data already sent stays in the cloud until you delete it.</li>
+        <li>Delete your study data or account by following the section above.</li>
+      </ul>
+      <p>
+        For anything else, email {mail} from the address you sign in with and say what you would like done. Withdrawing
+        consent does not affect data that was processed before.
+      </p>
+
       <h2>This website</h2>
       <p>The site only remembers your language choice, stored in your browser. Its code has no ads or tracking tools.</p>
 
@@ -171,7 +207,7 @@ export default function PrivacyPage() {
   return (
     <>
       <PageTitle title={<T vi="Quyền riêng tư" en="Privacy" />}>
-        <T vi="Áp dụng cho ứng dụng FM Dictionary. Cập nhật 23/12/2026." en="Applies to the FM Dictionary app. Updated 23 December 2026." />
+        <T vi="Áp dụng cho ứng dụng FM Dictionary. Cập nhật 24/12/2026." en="Applies to the FM Dictionary app. Updated 24 December 2026." />
       </PageTitle>
       <article className="page pb-24">
         <div className="article max-w-prose [&>h2:first-child]:mt-0">
