@@ -28,6 +28,7 @@ function Vietnamese() {
 
       <h2>Tài khoản</h2>
       <ul>
+        <li>Bạn cần đủ 16 tuổi để tạo tài khoản.</li>
         <li>Bạn có thể tạo tài khoản bằng email và mật khẩu, Google hoặc Apple để đồng bộ tiến độ giữa các máy.</li>
         <li>Bạn chịu trách nhiệm giữ kín thông tin đăng nhập và các hoạt động dưới tài khoản của mình.</li>
         <li>
@@ -82,6 +83,7 @@ function English() {
 
       <h2>Accounts</h2>
       <ul>
+        <li>You must be at least 16 to create an account.</li>
         <li>You may create an account with email and password, Google or Apple to sync progress between devices.</li>
         <li>You are responsible for keeping your login details private and for activity under your account.</li>
         <li>We may suspend or close accounts that break these terms or disrupt the service.</li>
@@ -123,7 +125,7 @@ export default function TermsPage() {
   return (
     <>
       <PageTitle title={<T vi="Điều khoản sử dụng" en="Terms of use" />}>
-        <T vi="Áp dụng cho ứng dụng FM Dictionary. Cập nhật 23/12/2026." en="Applies to the FM Dictionary app. Updated 23 December 2026." />
+        <T vi="Áp dụng cho ứng dụng FM Dictionary. Cập nhật 25/12/2026." en="Applies to the FM Dictionary app. Updated 25 December 2026." />
       </PageTitle>
       <article className="page pb-24">
         <div className="article max-w-prose [&>h2:first-child]:mt-0">

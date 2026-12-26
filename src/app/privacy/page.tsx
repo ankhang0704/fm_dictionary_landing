@@ -21,6 +21,20 @@ function Vietnamese() {
         và cách bạn xóa dữ liệu.
       </p>
 
+      <h2>Độ tuổi và sự đồng ý</h2>
+      <p>
+        Bạn cần đủ 16 tuổi để tạo tài khoản. Nếu bạn biết một người dưới 16 tuổi đã tạo tài khoản, hãy gửi email tới {mail} để
+        chúng tôi xóa.
+      </p>
+      <p>
+        Trước khi tạo tài khoản, app hỏi bạn đồng ý với chính sách này, dù bạn dùng email, Google hay Apple. App lưu phiên
+        bản chính sách và thời điểm bạn đồng ý.
+      </p>
+      <p>
+        Bản 1.1.5 trở xuống chưa có bước này. Nếu bạn đã có tài khoản, app hỏi một lần sau khi bạn cập nhật lên bản mới hơn.
+      </p>
+      <p>Khi có thay đổi quan trọng, app sẽ hỏi lại.</p>
+
       <h2>Dữ liệu nằm trên máy của bạn</h2>
       <p>
         Bạn dùng app mà không cần tài khoản. Khi đó tiến độ học, từ đã lưu, kết quả kiểm tra, lịch sử tìm kiếm và cài đặt
@@ -32,19 +46,32 @@ function Vietnamese() {
       <ul>
         <li>Tên và email. Nếu đăng nhập bằng Google hoặc Apple, app có thể lưu thêm liên kết ảnh đại diện.</li>
         <li>Tiến độ học từ, gồm từ đã lưu, ngày ôn và điểm phát âm. Kết quả bài kiểm tra và mục tiêu mỗi ngày.</li>
+        <li>Phiên bản chính sách và thời điểm bạn đồng ý.</li>
         <li>
           Nếu bạn tham gia nhóm học: các chỉ số cho bảng xếp hạng, gồm số từ đã thuộc, số từ học trong ngày và trong tuần,
           chuỗi ngày, chặng học và bài kiểm tra đạt.
         </li>
       </ul>
       <p>Lịch sử tìm kiếm và ảnh đại diện bạn chọn từ thư viện vẫn ở trên máy.</p>
-      <p>Firebase và các dịch vụ nhận dạng giọng nói có thể đặt máy chủ ngoài Việt Nam.</p>
+      <p>
+        App tải nội dung từ điển mới qua máy chủ Cloudflare. Mã tài khoản của bạn được dùng để giới hạn số lượt gọi tới máy
+        chủ này.
+      </p>
+      <p>Google, Cloudflare, Microsoft và Groq có thể xử lý dữ liệu trên máy chủ đặt ngoài Việt Nam.</p>
+
+      <h2>Thời gian lưu</h2>
+      <ul>
+        <li>Tiến độ học và kết quả kiểm tra trên đám mây: tới khi bạn xóa dữ liệu học hoặc xóa tài khoản.</li>
+        <li>Tên, email và thời điểm bạn đồng ý: tới khi bạn xóa tài khoản.</li>
+        <li>Chỉ số trên bảng xếp hạng nhóm: tới khi bạn rời nhóm hoặc xóa tài khoản.</li>
+        <li>Báo cáo bạn đã gửi: tới khi bạn yêu cầu xóa.</li>
+      </ul>
 
       <h2>Điều người khác nhìn thấy</h2>
       <p>
-        Người cùng nhóm thấy tên hiển thị, số từ đã thuộc, chuỗi ngày học, chặng học và số bài kiểm tra đạt của bạn. Họ
-        không thấy email. Các điểm này được lưu ở nơi mà tài khoản đã đăng nhập khác có thể đọc, nên hãy chọn tên hiển
-        thị mà bạn thấy thoải mái khi người khác nhìn thấy.
+        Người cùng nhóm thấy tên hiển thị, số từ đã thuộc, số từ học trong ngày và trong tuần, chuỗi ngày học, chặng học và
+        số bài kiểm tra đạt của bạn. Họ không thấy email. Các điểm này được lưu ở nơi mà tài khoản đã đăng nhập khác có thể
+        đọc, nên hãy chọn tên hiển thị mà bạn thấy thoải mái khi người khác nhìn thấy.
       </p>
       <p>
         Tên nhóm, tổng điểm và số thành viên hiện trên bảng xếp hạng chung cho mọi người đã đăng nhập. Đừng đặt tên nhóm
@@ -72,13 +99,21 @@ function Vietnamese() {
 
       <h2>Xóa dữ liệu và tài khoản</h2>
       <ul>
-        <li>Xóa dữ liệu học: Cài đặt, Vùng nguy hiểm, Xóa dữ liệu. Nếu đang đăng nhập, tiến độ trên đám mây cũng bị xóa. Tên, ảnh đại diện và dấu hoàn thành lộ trình vẫn còn trên máy.</li>
+        <li>Xóa dữ liệu học: Cài đặt, Vùng nguy hiểm, Xóa dữ liệu. Nếu đang đăng nhập, tiến độ trên đám mây cũng bị xóa, còn các chỉ số trên bảng xếp hạng về 0 và vẫn kèm tên hiển thị. Tên, ảnh đại diện và cài đặt vẫn được giữ.</li>
         <li>
           Xóa tài khoản: Cài đặt, Vùng nguy hiểm, Xóa tài khoản. Bước này xóa hồ sơ và tiến độ trên đám mây, điểm trên
-          bảng xếp hạng và tư cách thành viên nhóm. Gỡ app để xóa toàn bộ dữ liệu trên máy.
+          bảng xếp hạng, tư cách thành viên nhóm và dữ liệu của bạn trên máy.
         </li>
-        <li>Nhóm do bạn tạo và báo cáo bạn đã gửi không tự động bị xóa. Hãy giải tán nhóm trước, hoặc viết cho chúng tôi.</li>
-        <li>Ở bản 1.1.4, bước cuối có thể báo lỗi và tài khoản đăng nhập vẫn còn. Khi đó hãy gửi email để chúng tôi xóa nốt.</li>
+        <li>Nhóm do bạn tạo được giao cho một thành viên còn lại, hoặc bị xóa nếu không còn ai.</li>
+        <li>Báo cáo bạn đã gửi không tự động bị xóa. Hãy viết cho chúng tôi nếu bạn muốn xóa.</li>
+      </ul>
+      <p>Nếu bạn đang dùng bản cũ, hãy cập nhật app trước khi xóa:</p>
+      <ul>
+        <li>Bản 1.1.5 trở xuống không giao lại hay xóa nhóm do bạn tạo. Hãy giải tán nhóm trước, hoặc viết cho chúng tôi.</li>
+        <li>
+          Bản 1.1.4 trở xuống có thể báo lỗi ở bước cuối và tài khoản đăng nhập vẫn còn. Khi đó hãy gửi email để chúng tôi xóa
+          nốt, và gỡ app để xóa dữ liệu trên máy. Khi bạn xóa dữ liệu học, dấu hoàn thành lộ trình vẫn còn trên máy.
+        </li>
       </ul>
 
       <h2>Quyền của bạn với dữ liệu</h2>
@@ -92,6 +127,7 @@ function Vietnamese() {
         <li>Sửa tên hiển thị trong Hồ sơ.</li>
         <li>Ngừng gửi bản ghi âm: tắt quyền micro của app trong cài đặt điện thoại.</li>
         <li>Ngừng đồng bộ dữ liệu mới: đăng xuất. Dữ liệu đã gửi vẫn còn trên đám mây cho tới khi bạn xóa.</li>
+        <li>Rút lại sự đồng ý: xóa tài khoản. Bạn vẫn dùng app được mà không cần đăng nhập.</li>
         <li>Xóa dữ liệu học hoặc tài khoản theo hướng dẫn ở mục trên.</li>
       </ul>
       <p>
@@ -116,6 +152,21 @@ function English() {
         it sends and where, and how you can delete your data.
       </p>
 
+      <h2>Age and consent</h2>
+      <p>
+        You must be at least 16 to create an account. If you know that someone under 16 has created one, email {mail} and we
+        will delete it.
+      </p>
+      <p>
+        Before you create an account, the app asks you to agree to this policy, whether you use email, Google or Apple. It
+        stores the policy version and the time you agreed.
+      </p>
+      <p>
+        Version 1.1.5 and earlier do not have this step. If you already have an account, the app asks once after you update to
+        a newer version.
+      </p>
+      <p>When something important changes, the app will ask again.</p>
+
       <h2>Data on your phone</h2>
       <p>
         You can use the app without an account. Your progress, saved words, test results, search history and settings then
@@ -127,19 +178,32 @@ function English() {
       <ul>
         <li>Your name and email. With Google or Apple sign-in, it may also store a link to your profile picture.</li>
         <li>Word progress, including saved words, review dates and pronunciation scores. Test results and your daily goal.</li>
+        <li>The policy version and the time you agreed to it.</li>
         <li>
           If you join a study group: leaderboard figures, meaning words learned, words studied today and this week, streak,
           stage and tests passed.
         </li>
       </ul>
       <p>Search history and a profile photo picked from your library stay on your phone.</p>
-      <p>Firebase and the speech recognition services may use servers outside Vietnam.</p>
+      <p>
+        The app downloads new dictionary content through a Cloudflare server. Your account ID is used to limit the number of
+        requests to that server.
+      </p>
+      <p>Google, Cloudflare, Microsoft and Groq may process data on servers outside Vietnam.</p>
+
+      <h2>How long data is kept</h2>
+      <ul>
+        <li>Study progress and test results in the cloud: until you reset your study data or delete your account.</li>
+        <li>Your name, email and the time you agreed: until you delete your account.</li>
+        <li>Group leaderboard figures: until you leave the group or delete your account.</li>
+        <li>Reports you sent: until you ask us to delete them.</li>
+      </ul>
 
       <h2>What other people can see</h2>
       <p>
-        People in your group see your display name, words learned, streak, stage and tests passed. They do not see your
-        email. These scores are kept where other signed-in accounts are able to read them, so pick a display name you are
-        comfortable sharing.
+        People in your group see your display name, words learned, words studied today and this week, streak, stage and tests
+        passed. They do not see your email. These scores are kept where other signed-in accounts are able to read them, so
+        pick a display name you are comfortable sharing.
       </p>
       <p>
         Each group’s name, total score and member count appear on the app-wide leaderboard for everyone who is signed in.
@@ -167,13 +231,22 @@ function English() {
 
       <h2>Deleting your data and account</h2>
       <ul>
-        <li>Study data: Settings, Danger Zone, Reset Data. If you are signed in, your cloud progress is erased too. Your name, profile picture and completed roadmap lessons stay on the phone.</li>
+        <li>Study data: Settings, Danger Zone, Reset Data. If you are signed in, your cloud progress is erased too, and your leaderboard figures go back to 0 but still show your display name. Your name, profile picture and settings are kept.</li>
         <li>
-          Account: Settings, Danger Zone, Delete Account. This removes your cloud profile and progress, leaderboard scores
-          and group memberships. Uninstall the app to clear everything on your phone.
+          Account: Settings, Danger Zone, Delete Account. This removes your cloud profile and progress, leaderboard scores,
+          group memberships and your data on the phone.
         </li>
-        <li>Groups you created and reports you sent are not removed automatically. Disband your groups first, or write to us.</li>
-        <li>In version 1.1.4 the last step may show an error and leave your sign-in account in place. If so, email us and we will finish the deletion.</li>
+        <li>A group you created is handed over to a remaining member, or deleted if nobody else is in it.</li>
+        <li>Reports you sent are not deleted automatically. Write to us if you want them deleted.</li>
+      </ul>
+      <p>If you use an older version, update the app before you delete anything:</p>
+      <ul>
+        <li>Version 1.1.5 and earlier do not hand over or delete groups you created. Disband them first, or write to us.</li>
+        <li>
+          Version 1.1.4 and earlier may show an error at the last step and leave your sign-in account in place. If so, email us
+          and we will finish the deletion, and uninstall the app to clear the data on your phone. When you reset your study
+          data, completed roadmap lessons stay on the phone.
+        </li>
       </ul>
 
       <h2>Your rights over your data</h2>
@@ -187,6 +260,7 @@ function English() {
         <li>Change your display name in Profile.</li>
         <li>Stop sending recordings: turn off the app’s microphone permission in your phone settings.</li>
         <li>Stop syncing new data: sign out. Data already sent stays in the cloud until you delete it.</li>
+        <li>Withdraw your consent: delete your account. You can keep using the app without signing in.</li>
         <li>Delete your study data or account by following the section above.</li>
       </ul>
       <p>
@@ -207,7 +281,7 @@ export default function PrivacyPage() {
   return (
     <>
       <PageTitle title={<T vi="Quyền riêng tư" en="Privacy" />}>
-        <T vi="Áp dụng cho ứng dụng FM Dictionary. Cập nhật 24/12/2026." en="Applies to the FM Dictionary app. Updated 24 December 2026." />
+        <T vi="Áp dụng cho ứng dụng FM Dictionary. Phiên bản 25/12/2026." en="Applies to the FM Dictionary app. Version of 25 December 2026." />
       </PageTitle>
       <article className="page pb-24">
         <div className="article max-w-prose [&>h2:first-child]:mt-0">
